@@ -1,0 +1,308 @@
+[
+  {
+    "id": "ID-AC",
+    "name": "Aceh",
+    "name_en": "Aceh",
+    "iso": "ID-AC",
+    "latitude": 3.955082,
+    "longitude": 96.648632,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-BA",
+    "name": "Bali",
+    "name_en": "Bali",
+    "iso": "ID-BA",
+    "latitude": -8.455371,
+    "longitude": 115.071556,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-BB",
+    "name": "Bangka-Belitung Islands",
+    "name_en": "Bangka-Belitung Islands",
+    "iso": "ID-BB",
+    "latitude": -2.243132,
+    "longitude": 107.190339,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-BT",
+    "name": "Banten",
+    "name_en": "Banten",
+    "iso": "ID-BT",
+    "latitude": -6.42225,
+    "longitude": 105.939785,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-BE",
+    "name": "Bengkulu",
+    "name_en": "Bengkulu",
+    "iso": "ID-BE",
+    "latitude": -3.895649,
+    "longitude": 102.208272,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-YO",
+    "name": "DI Yogyakarta",
+    "name_en": "Special Region of Yogyakarta",
+    "iso": "ID-YO",
+    "latitude": -7.872745,
+    "longitude": 110.421085,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-GO",
+    "name": "Gorontalo",
+    "name_en": "Gorontalo",
+    "iso": "ID-GO",
+    "latitude": 0.67282,
+    "longitude": 122.35396,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-JK",
+    "name": "Jakarta Special Capital Region",
+    "name_en": "Jakarta Special Capital Region",
+    "iso": "ID-JK",
+    "latitude": -6.223342,
+    "longitude": 106.829781,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-JA",
+    "name": "Jambi",
+    "name_en": "Jambi",
+    "iso": "ID-JA",
+    "latitude": -1.758342,
+    "longitude": 102.805965,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-JB",
+    "name": "Jawa Barat",
+    "name_en": "West Java",
+    "iso": "ID-JB",
+    "latitude": -6.867722,
+    "longitude": 107.628825,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-JT",
+    "name": "Jawa Tengah",
+    "name_en": "Central Java",
+    "iso": "ID-JT",
+    "latitude": -6.968829,
+    "longitude": 110.144487,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-JI",
+    "name": "Jawa Timur",
+    "name_en": "East Java",
+    "iso": "ID-JI",
+    "latitude": -6.912027,
+    "longitude": 113.583757,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-KB",
+    "name": "Kalimantan Barat",
+    "name_en": "West Kalimantan",
+    "iso": "ID-KB",
+    "latitude": -0.480249,
+    "longitude": 111.403002,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-KS",
+    "name": "Kalimantan Selatan",
+    "name_en": "South Kalimantan",
+    "iso": "ID-KS",
+    "latitude": -3.201965,
+    "longitude": 115.706712,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-KT",
+    "name": "Kalimantan Tengah",
+    "name_en": "Central Kalimantan",
+    "iso": "ID-KT",
+    "latitude": -1.374344,
+    "longitude": 113.29007,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-KI",
+    "name": "Kalimantan Timur",
+    "name_en": "East Kalimantan",
+    "iso": "ID-KI",
+    "latitude": 0.094767,
+    "longitude": 116.41162,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-KU",
+    "name": "Kalimantan Utara",
+    "name_en": "North Kalimantan",
+    "iso": "ID-KU",
+    "latitude": 2.726682,
+    "longitude": 116.282803,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-KR",
+    "name": "Kepulauan Riau",
+    "name_en": "Riau Islands",
+    "iso": "ID-KR",
+    "latitude": 2.045748,
+    "longitude": 106.229073,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-LA",
+    "name": "Lampung",
+    "name_en": "Lampung",
+    "iso": "ID-LA",
+    "latitude": -4.946146,
+    "longitude": 104.754598,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-MA",
+    "name": "Maluku",
+    "name_en": "Maluku",
+    "iso": "ID-MA",
+    "latitude": -5.535491,
+    "longitude": 130.315709,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-MU",
+    "name": "Maluku Utara",
+    "name_en": "North Maluku",
+    "iso": "ID-MU",
+    "latitude": 0.084152,
+    "longitude": 126.900658,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-NB",
+    "name": "Nusa Tenggara Barat",
+    "name_en": "West Nusa Tenggara",
+    "iso": "ID-NB",
+    "latitude": -8.294176,
+    "longitude": 117.578145,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-NT",
+    "name": "Nusa Tenggara Timur",
+    "name_en": "East Nusa Tenggara",
+    "iso": "ID-NT",
+    "latitude": -9.393055,
+    "longitude": 122.059912,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-PA",
+    "name": "Papua",
+    "name_en": "Papua",
+    "iso": "ID-PA",
+    "latitude": -4.141576,
+    "longitude": 137.614995,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-PB",
+    "name": "Papua Barat",
+    "name_en": "West Papua",
+    "iso": "ID-PB",
+    "latitude": -1.616974,
+    "longitude": 132.27642,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-RI",
+    "name": "Riau",
+    "name_en": "Riau",
+    "iso": "ID-RI",
+    "latitude": 0.717591,
+    "longitude": 101.94306,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-SR",
+    "name": "Sulawesi Barat",
+    "name_en": "West Sulawesi",
+    "iso": "ID-SR",
+    "latitude": -2.215712,
+    "longitude": 119.33258,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-SN",
+    "name": "Sulawesi Selatan",
+    "name_en": "South Sulawesi",
+    "iso": "ID-SN",
+    "latitude": -4.653337,
+    "longitude": 119.746237,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-ST",
+    "name": "Sulawesi Tengah",
+    "name_en": "Central Sulawesi",
+    "iso": "ID-ST",
+    "latitude": -0.953327,
+    "longitude": 121.727909,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-SG",
+    "name": "Sulawesi Tenggara",
+    "name_en": "Southeast Sulawesi",
+    "iso": "ID-SG",
+    "latitude": -4.461649,
+    "longitude": 122.738781,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-SA",
+    "name": "Sulawesi Utara",
+    "name_en": "North Sulawesi",
+    "iso": "ID-SA",
+    "latitude": 2.928825,
+    "longitude": 125.130687,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-SB",
+    "name": "Sumatera Barat",
+    "name_en": "West Sumatra",
+    "iso": "ID-SB",
+    "latitude": -1.226763,
+    "longitude": 100.241232,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-SS",
+    "name": "Sumatera Selatan",
+    "name_en": "South Sumatra",
+    "iso": "ID-SS",
+    "latitude": -3.275032,
+    "longitude": 104.080388,
+    "type": "Provinsi"
+  },
+  {
+    "id": "ID-SU",
+    "name": "Sumatera Utara",
+    "name_en": "North Sumatra",
+    "iso": "ID-SU",
+    "latitude": 1.831672,
+    "longitude": 98.749408,
+    "type": "Provinsi"
+  }
+]

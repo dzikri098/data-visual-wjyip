@@ -1,0 +1,520 @@
+name,province,latitude,longitude,type
+Aceh Barat,IDN,4.452141,96.185668,Kabupaten/Kota
+Aceh Barat Daya,IDN,3.835735,96.867257,Kabupaten/Kota
+Aceh Besar,IDN,5.408666,95.425966,Kabupaten/Kota
+Aceh Jaya,IDN,4.810818,95.666548,Kabupaten/Kota
+Aceh Selatan,IDN,3.070009,97.424192,Kabupaten/Kota
+Aceh Singkil,IDN,2.306915,97.637141,Kabupaten/Kota
+Aceh Tamiang,IDN,4.203799,98.000983,Kabupaten/Kota
+Aceh Tengah,IDN,4.56251,96.814866,Kabupaten/Kota
+Aceh Tenggara,IDN,3.338029,97.617485,Kabupaten/Kota
+Aceh Timur,IDN,4.702812,97.639237,Kabupaten/Kota
+Aceh Utara,IDN,4.9936,97.150689,Kabupaten/Kota
+Agam,IDN,-0.253183,100.153757,Kabupaten/Kota
+Alor,IDN,-8.333477,124.475402,Kabupaten/Kota
+Asahan,IDN,2.846892,99.533046,Kabupaten/Kota
+Asmat,IDN,-5.582591,138.597424,Kabupaten/Kota
+Badung,IDN,-8.544695,115.167576,Kabupaten/Kota
+Balangan,IDN,-2.285187,115.586507,Kabupaten/Kota
+Bandung,IDN,-7.063472,107.591171,Kabupaten/Kota
+Bandung Barat,IDN,-6.905264,107.454231,Kabupaten/Kota
+Banggai,IDN,-1.048646,122.650575,Kabupaten/Kota
+Banggai Kepulauan,IDN,-1.399208,123.172836,Kabupaten/Kota
+Banggai Laut,IDN,-1.859574,123.614734,Kabupaten/Kota
+Bangka,IDN,-1.935945,105.941826,Kabupaten/Kota
+Bangka Barat,IDN,-1.840589,105.447124,Kabupaten/Kota
+Bangka Selatan,IDN,-2.786149,106.490618,Kabupaten/Kota
+Bangka Tengah,IDN,-2.432812,106.299331,Kabupaten/Kota
+Bangkalan,IDN,-7.046196,112.910568,Kabupaten/Kota
+Bangli,IDN,-8.332877,115.345586,Kabupaten/Kota
+Banjar,IDN,-3.279448,115.051218,Kabupaten/Kota
+Banjarnegara,IDN,-7.355957,109.639572,Kabupaten/Kota
+Bantaeng,IDN,-5.471544,119.977716,Kabupaten/Kota
+Bantul,IDN,-7.897956,110.362641,Kabupaten/Kota
+Banyu Asin,IDN,-2.398691,104.817278,Kabupaten/Kota
+Banyumas,IDN,-7.455001,109.168573,Kabupaten/Kota
+Banyuwangi,IDN,-8.332513,114.221,Kabupaten/Kota
+Barito Kuala,IDN,-3.03015,114.604198,Kabupaten/Kota
+Barito Selatan,IDN,-1.964018,115.034508,Kabupaten/Kota
+Barito Timur,IDN,-2.014881,115.174648,Kabupaten/Kota
+Barito Utara,IDN,-0.739696,115.152091,Kabupaten/Kota
+Barru,IDN,-4.433788,119.696707,Kabupaten/Kota
+Batang,IDN,-7.032199,109.863384,Kabupaten/Kota
+Batang Hari,IDN,-1.853121,102.988379,Kabupaten/Kota
+Batu Bara,IDN,3.229671,99.480008,Kabupaten/Kota
+Bekasi,IDN,-6.200084,107.1326,Kabupaten/Kota
+Belitung,IDN,-2.939556,107.549799,Kabupaten/Kota
+Belitung Timur,IDN,-2.954949,108.299332,Kabupaten/Kota
+Belu,IDN,-9.175807,124.992884,Kabupaten/Kota
+Bener Meriah,IDN,4.774794,96.992393,Kabupaten/Kota
+Bengkalis,IDN,1.525227,101.720594,Kabupaten/Kota
+Bengkayang,IDN,1.033073,109.414445,Kabupaten/Kota
+Bengkulu Selatan,IDN,-4.358941,103.044223,Kabupaten/Kota
+Bengkulu Tengah,IDN,-3.677797,102.409879,Kabupaten/Kota
+Bengkulu Utara,IDN,-4.115752,101.998731,Kabupaten/Kota
+Berau,IDN,1.815099,117.582357,Kabupaten/Kota
+Biak Numfor,IDN,-1.012912,135.74611,Kabupaten/Kota
+Bima,IDN,-8.483268,118.550637,Kabupaten/Kota
+Bintan,IDN,0.913333,105.907928,Kabupaten/Kota
+Bireuen,IDN,5.083564,96.625355,Kabupaten/Kota
+Blitar,IDN,-8.131696,112.217266,Kabupaten/Kota
+Blora,IDN,-7.110553,111.36821,Kabupaten/Kota
+Boalemo,IDN,0.681626,122.366204,Kabupaten/Kota
+Bogor,IDN,-6.545363,106.814096,Kabupaten/Kota
+Bojonegoro,IDN,-7.227837,111.794685,Kabupaten/Kota
+Bolaang Mongondow,IDN,0.720654,124.034904,Kabupaten/Kota
+Bolaang Mongondow Selatan,IDN,0.454553,123.978651,Kabupaten/Kota
+Bolaang Mongondow Timur,IDN,0.711548,124.517666,Kabupaten/Kota
+Bolaang Mongondow Utara,IDN,0.760189,123.425774,Kabupaten/Kota
+Bombana,IDN,-4.924827,121.809489,Kabupaten/Kota
+Bondowoso,IDN,-7.945285,113.936027,Kabupaten/Kota
+Bone,IDN,-4.680029,120.089019,Kabupaten/Kota
+Bone Bolango,IDN,0.556186,123.294441,Kabupaten/Kota
+Boven Digoel,IDN,-6.153584,140.322217,Kabupaten/Kota
+Boyolali,IDN,-7.387092,110.61942,Kabupaten/Kota
+Brebes,IDN,-7.053097,108.93423,Kabupaten/Kota
+Buleleng,IDN,-8.222463,114.944603,Kabupaten/Kota
+Bulukumba,IDN,-5.484124,120.217275,Kabupaten/Kota
+Bulungan,IDN,2.846941,116.987577,Kabupaten/Kota
+Bungo,IDN,-1.515752,101.978339,Kabupaten/Kota
+Buol,IDN,0.994226,121.518907,Kabupaten/Kota
+Buru,IDN,-3.344873,126.690795,Kabupaten/Kota
+Buru Selatan,IDN,-3.508426,126.619598,Kabupaten/Kota
+Buton,IDN,-5.368507,122.952214,Kabupaten/Kota
+Buton Selatan,IDN,-5.852089,122.644994,Kabupaten/Kota
+Buton Tengah,IDN,-5.332643,122.290807,Kabupaten/Kota
+Buton Utara,IDN,-4.753485,123.020811,Kabupaten/Kota
+Ciamis,IDN,-7.311304,108.446625,Kabupaten/Kota
+Cianjur,IDN,-7.053836,107.130444,Kabupaten/Kota
+Cilacap,IDN,-7.461793,108.975678,Kabupaten/Kota
+Cirebon,IDN,-6.761245,108.585186,Kabupaten/Kota
+Dairi,IDN,2.835384,98.254396,Kabupaten/Kota
+Danau,IDN,-1.837251,112.708256,Kabupaten/Kota
+Danau Toba,IDN,2.610336,98.835778,Kabupaten/Kota
+Deiyai,IDN,-4.15571,136.408159,Kabupaten/Kota
+Deli Serdang,IDN,3.479872,98.707102,Kabupaten/Kota
+Demak,IDN,-6.922893,110.651079,Kabupaten/Kota
+Dharmasraya,IDN,-1.250643,101.519325,Kabupaten/Kota
+Dogiyai,IDN,-3.999397,135.63729,Kabupaten/Kota
+Dompu,IDN,-8.493799,118.116749,Kabupaten/Kota
+Donggala,IDN,-0.350993,119.825056,Kabupaten/Kota
+Empat Lawang,IDN,-3.717045,102.906597,Kabupaten/Kota
+Ende,IDN,-8.673623,121.710346,Kabupaten/Kota
+Enrekang,IDN,-3.532093,119.892275,Kabupaten/Kota
+Fakfak,IDN,-3.202963,132.838646,Kabupaten/Kota
+Flores Timur,IDN,-8.350239,122.994027,Kabupaten/Kota
+Garut,IDN,-7.342926,107.778154,Kabupaten/Kota
+Gayo Lues,IDN,3.981049,97.323527,Kabupaten/Kota
+Gianyar,IDN,-8.481851,115.298121,Kabupaten/Kota
+Gorontalo,IDN,0.702091,122.66266,Kabupaten/Kota
+Gorontalo Utara,IDN,0.865079,122.628408,Kabupaten/Kota
+Gowa,IDN,-5.330119,119.697897,Kabupaten/Kota
+Gresik,IDN,-6.561616,112.57156,Kabupaten/Kota
+Grobogan,IDN,-7.097925,110.8942,Kabupaten/Kota
+Gunung Kidul,IDN,-7.993094,110.581935,Kabupaten/Kota
+Gunung Mas,IDN,-0.986919,113.51306,Kabupaten/Kota
+Halmahera Barat,IDN,1.358923,127.592954,Kabupaten/Kota
+Halmahera Selatan,IDN,-0.745742,127.812992,Kabupaten/Kota
+Halmahera Tengah,IDN,0.221126,128.713044,Kabupaten/Kota
+Halmahera Timur,IDN,1.002923,128.224785,Kabupaten/Kota
+Halmahera Utara,IDN,1.559536,127.834899,Kabupaten/Kota
+Hulu Sungai Selatan,IDN,-2.718126,115.232875,Kabupaten/Kota
+Hulu Sungai Tengah,IDN,-2.611486,115.524203,Kabupaten/Kota
+Hulu Sungai Utara,IDN,-2.429751,115.131472,Kabupaten/Kota
+Humbang Hasundutan,IDN,2.238298,98.607129,Kabupaten/Kota
+Hutan,IDN,-7.172585,110.358277,Kabupaten/Kota
+Indragiri Hilir,IDN,-0.292449,103.18481,Kabupaten/Kota
+Indragiri Hulu,IDN,-0.492559,102.248466,Kabupaten/Kota
+Indramayu,IDN,-6.449491,108.194889,Kabupaten/Kota
+Intan Jaya,IDN,-3.408609,136.742529,Kabupaten/Kota
+Jayapura,IDN,-3.03624,140.037773,Kabupaten/Kota
+Jayawijaya,IDN,-4.122578,138.977565,Kabupaten/Kota
+Jember,IDN,-8.265633,113.652912,Kabupaten/Kota
+Jembrana,IDN,-8.31414,114.684325,Kabupaten/Kota
+Jeneponto,IDN,-5.544826,119.712021,Kabupaten/Kota
+Jepara,IDN,-6.261028,110.569737,Kabupaten/Kota
+Jombang,IDN,-7.561479,112.259231,Kabupaten/Kota
+Kaimana,IDN,-3.548338,134.034774,Kabupaten/Kota
+Kampar,IDN,0.320341,101.061364,Kabupaten/Kota
+Kapuas,IDN,-1.917991,114.22215,Kabupaten/Kota
+Kapuas Hulu,IDN,0.834058,112.876572,Kabupaten/Kota
+Karang Asem,IDN,-8.358686,115.551207,Kabupaten/Kota
+Karanganyar,IDN,-7.619598,110.951425,Kabupaten/Kota
+Karawang,IDN,-6.265328,107.36398,Kabupaten/Kota
+Karimun,IDN,0.835693,103.633028,Kabupaten/Kota
+Karo,IDN,3.099626,98.249726,Kabupaten/Kota
+Katingan,IDN,-1.875477,112.933167,Kabupaten/Kota
+Kaur,IDN,-4.590561,103.416841,Kabupaten/Kota
+Kayong Utara,IDN,-1.247658,109.574453,Kabupaten/Kota
+Kebumen,IDN,-7.643908,109.609325,Kabupaten/Kota
+Kediri,IDN,-7.801563,112.109619,Kabupaten/Kota
+Keerom,IDN,-3.326663,140.652999,Kabupaten/Kota
+Kendal,IDN,-7.018768,110.1394,Kabupaten/Kota
+Kepahiang,IDN,-3.647536,102.627774,Kabupaten/Kota
+Kepulauan Anambas,IDN,2.903613,106.04109,Kabupaten/Kota
+Kepulauan Aru,IDN,-6.212611,134.479821,Kabupaten/Kota
+Kepulauan Mentawai,IDN,-2.461075,99.825395,Kabupaten/Kota
+Kepulauan Meranti,IDN,1.051971,102.721647,Kabupaten/Kota
+Kepulauan Sangihe,IDN,3.901515,125.526826,Kabupaten/Kota
+Kepulauan Selayar,IDN,-6.627151,121.054868,Kabupaten/Kota
+Kepulauan Seribu,IDN,-5.612241,106.615506,Kabupaten/Kota
+Kepulauan Sula,IDN,-2.114435,125.907376,Kabupaten/Kota
+Kepulauan Talaud,IDN,4.646704,126.870428,Kabupaten/Kota
+Kepulauan Yapen,IDN,-1.720018,136.032074,Kabupaten/Kota
+Kerinci,IDN,-2.061234,101.482954,Kabupaten/Kota
+Ketapang,IDN,-1.696742,110.590441,Kabupaten/Kota
+Klaten,IDN,-7.674801,110.622911,Kabupaten/Kota
+Klungkung,IDN,-8.639687,115.492049,Kabupaten/Kota
+Kolaka,IDN,-4.101748,121.455488,Kabupaten/Kota
+Kolaka Timur,IDN,-3.819644,121.567278,Kabupaten/Kota
+Kolaka Utara,IDN,-3.263436,121.153359,Kabupaten/Kota
+Konawe,IDN,-3.512911,122.042164,Kabupaten/Kota
+Konawe Kepulauan,IDN,-4.119353,123.097295,Kabupaten/Kota
+Konawe Selatan,IDN,-4.260075,122.407931,Kabupaten/Kota
+Konawe Utara,IDN,-3.419487,121.957189,Kabupaten/Kota
+Kota Ambon,IDN,-3.683689,128.16471,Kabupaten/Kota
+Kota Balikpapan,IDN,-1.160813,116.869323,Kabupaten/Kota
+Kota Banda Aceh,IDN,5.561845,95.328702,Kabupaten/Kota
+Kota Bandar Lampung,IDN,-5.428656,105.267475,Kabupaten/Kota
+Kota Bandung,IDN,-6.90331,107.642621,Kabupaten/Kota
+Kota Banjar,IDN,-7.380539,108.566071,Kabupaten/Kota
+Kota Banjar Baru,IDN,-3.483889,114.814133,Kabupaten/Kota
+Kota Banjarmasin,IDN,-3.324683,114.590768,Kabupaten/Kota
+Kota Baru,IDN,-3.525265,116.035612,Kabupaten/Kota
+Kota Batam,IDN,0.834432,104.013243,Kabupaten/Kota
+Kota Batu,IDN,-7.833696,112.534171,Kabupaten/Kota
+Kota Baubau,IDN,-5.423213,122.662797,Kabupaten/Kota
+Kota Bekasi,IDN,-6.284977,106.970127,Kabupaten/Kota
+Kota Bengkulu,IDN,-3.835987,102.32646,Kabupaten/Kota
+Kota Bima,IDN,-8.440819,118.797032,Kabupaten/Kota
+Kota Binjai,IDN,3.600218,98.488723,Kabupaten/Kota
+Kota Bitung,IDN,1.491392,125.163438,Kabupaten/Kota
+Kota Blitar,IDN,-8.096169,112.166526,Kabupaten/Kota
+Kota Bogor,IDN,-6.595193,106.791892,Kabupaten/Kota
+Kota Bontang,IDN,0.111764,117.459175,Kabupaten/Kota
+Kota Bukittinggi,IDN,-0.299229,100.369072,Kabupaten/Kota
+Kota Cilegon,IDN,-5.978372,106.004847,Kabupaten/Kota
+Kota Cimahi,IDN,-6.882341,107.543257,Kabupaten/Kota
+Kota Cirebon,IDN,-6.743688,108.556978,Kabupaten/Kota
+Kota Denpasar,IDN,-8.672023,115.224194,Kabupaten/Kota
+Kota Depok,IDN,-6.387849,106.817798,Kabupaten/Kota
+Kota Dumai,IDN,1.85319,101.368731,Kabupaten/Kota
+Kota Gorontalo,IDN,0.534478,123.047554,Kabupaten/Kota
+Kota Gunungsitoli,IDN,1.252035,97.580451,Kabupaten/Kota
+Kota Jakarta Barat,IDN,-6.161314,106.75726,Kabupaten/Kota
+Kota Jakarta Pusat,IDN,-6.182313,106.836616,Kabupaten/Kota
+Kota Jakarta Selatan,IDN,-6.284106,106.80208,Kabupaten/Kota
+Kota Jakarta Timur,IDN,-6.261126,106.905083,Kabupaten/Kota
+Kota Jakarta Utara,IDN,-6.136074,106.842102,Kabupaten/Kota
+Kota Jambi,IDN,-1.62061,103.603115,Kabupaten/Kota
+Kota Jayapura,IDN,-2.651443,140.807037,Kabupaten/Kota
+Kota Kediri,IDN,-7.823031,112.017898,Kabupaten/Kota
+Kota Kendari,IDN,-4.000231,122.545496,Kabupaten/Kota
+Kota Kotamobagu,IDN,0.711246,124.316249,Kabupaten/Kota
+Kota Kupang,IDN,-10.211415,123.605385,Kabupaten/Kota
+Kota Langsa,IDN,4.484776,97.98158,Kabupaten/Kota
+Kota Lhokseumawe,IDN,5.162017,97.10268,Kabupaten/Kota
+Kota Lubuklinggau,IDN,-3.253772,102.86214,Kabupaten/Kota
+Kota Madiun,IDN,-7.637844,111.52751,Kabupaten/Kota
+Kota Magelang,IDN,-7.472619,110.219757,Kabupaten/Kota
+Kota Makassar,IDN,-5.119595,119.402627,Kabupaten/Kota
+Kota Malang,IDN,-7.981298,112.631926,Kabupaten/Kota
+Kota Manado,IDN,1.539318,124.807425,Kabupaten/Kota
+Kota Mataram,IDN,-8.588686,116.120091,Kabupaten/Kota
+Kota Medan,IDN,3.642367,98.669494,Kabupaten/Kota
+Kota Metro,IDN,-5.118449,105.310587,Kabupaten/Kota
+Kota Mojokerto,IDN,-7.470743,112.437342,Kabupaten/Kota
+Kota Padang,IDN,-0.936426,100.331519,Kabupaten/Kota
+Kota Padang Panjang,IDN,-0.469531,100.401337,Kabupaten/Kota
+Kota Padangsidimpuan,IDN,1.386855,99.285814,Kabupaten/Kota
+Kota Pagar Alam,IDN,-4.121448,103.268393,Kabupaten/Kota
+Kota Palangka Raya,IDN,-2.01117,113.794404,Kabupaten/Kota
+Kota Palembang,IDN,-2.979449,104.744217,Kabupaten/Kota
+Kota Palopo,IDN,-2.986773,120.140551,Kabupaten/Kota
+Kota Palu,IDN,-0.789562,119.899274,Kabupaten/Kota
+Kota Pangkal Pinang,IDN,-2.109297,106.111098,Kabupaten/Kota
+Kota Parepare,IDN,-4.02035,119.666122,Kabupaten/Kota
+Kota Pariaman,IDN,-0.612028,100.128401,Kabupaten/Kota
+Kota Pasuruan,IDN,-7.651848,112.912157,Kabupaten/Kota
+Kota Payakumbuh,IDN,-0.229496,100.632753,Kabupaten/Kota
+Kota Pekalongan,IDN,-6.893821,109.678349,Kabupaten/Kota
+Kota Pekanbaru,IDN,0.554698,101.459472,Kabupaten/Kota
+Kota Pematang Siantar,IDN,2.954586,99.063494,Kabupaten/Kota
+Kota Pontianak,IDN,-0.029658,109.32811,Kabupaten/Kota
+Kota Prabumulih,IDN,-3.454693,104.238322,Kabupaten/Kota
+Kota Probolinggo,IDN,-7.771289,113.202637,Kabupaten/Kota
+Kota Sabang,IDN,5.924349,95.245574,Kabupaten/Kota
+Kota Salatiga,IDN,-7.337387,110.501594,Kabupaten/Kota
+Kota Samarinda,IDN,-0.509686,117.175529,Kabupaten/Kota
+Kota Sawah Lunto,IDN,-0.661471,100.75663,Kabupaten/Kota
+Kota Semarang,IDN,-7.02305,110.387242,Kabupaten/Kota
+Kota Serang,IDN,-6.100279,106.16059,Kabupaten/Kota
+Kota Sibolga,IDN,1.730832,98.78406,Kabupaten/Kota
+Kota Singkawang,IDN,0.891032,109.0256,Kabupaten/Kota
+Kota Solok,IDN,-0.77888,100.615123,Kabupaten/Kota
+Kota Sorong,IDN,-0.866106,131.309422,Kabupaten/Kota
+Kota Subulussalam,IDN,2.756138,97.941669,Kabupaten/Kota
+Kota Sukabumi,IDN,-6.935711,106.915767,Kabupaten/Kota
+Kota Sungai Penuh,IDN,-2.138307,101.348889,Kabupaten/Kota
+Kota Surabaya,IDN,-7.273623,112.719172,Kabupaten/Kota
+Kota Surakarta,IDN,-7.559209,110.819034,Kabupaten/Kota
+Kota Tangerang,IDN,-6.176683,106.650034,Kabupaten/Kota
+Kota Tangerang Selatan,IDN,-6.295598,106.708313,Kabupaten/Kota
+Kota Tanjung Balai,IDN,2.972788,99.7954,Kabupaten/Kota
+Kota Tanjung Pinang,IDN,0.914967,104.444659,Kabupaten/Kota
+Kota Tarakan,IDN,3.341008,117.591872,Kabupaten/Kota
+Kota Tasikmalaya,IDN,-7.359982,108.231339,Kabupaten/Kota
+Kota Tebing Tinggi,IDN,3.328067,99.154126,Kabupaten/Kota
+Kota Tegal,IDN,-6.869785,109.118277,Kabupaten/Kota
+Kota Ternate,IDN,0.892851,126.783463,Kabupaten/Kota
+Kota Tidore Kepulauan,IDN,0.390061,127.596812,Kabupaten/Kota
+Kota Tomohon,IDN,1.329318,124.816627,Kabupaten/Kota
+Kota Tual,IDN,-5.448955,132.371403,Kabupaten/Kota
+Kota Yogyakarta,IDN,-7.803251,110.374845,Kabupaten/Kota
+Kotawaringin Barat,IDN,-2.548307,111.677653,Kabupaten/Kota
+Kotawaringin Timur,IDN,-2.229875,112.677634,Kabupaten/Kota
+Kuantan Singingi,IDN,-0.493818,101.476581,Kabupaten/Kota
+Kubu Raya,IDN,-0.378998,109.513213,Kabupaten/Kota
+Kudus,IDN,-6.79765,110.867979,Kabupaten/Kota
+Kulon Progo,IDN,-7.812577,110.138663,Kabupaten/Kota
+Kuningan,IDN,-6.987564,108.586902,Kabupaten/Kota
+Kupang,IDN,-9.812401,123.748671,Kabupaten/Kota
+Kutai Barat,IDN,-0.471243,115.871886,Kabupaten/Kota
+Kutai Kartanegara,IDN,0.19498,116.545011,Kabupaten/Kota
+Kutai Timur,IDN,0.930586,117.497684,Kabupaten/Kota
+Labuhan Batu,IDN,2.270234,100.01323,Kabupaten/Kota
+Labuhan Batu Selatan,IDN,1.833775,100.060497,Kabupaten/Kota
+Labuhan Batu Utara,IDN,2.425569,99.734229,Kabupaten/Kota
+Lahat,IDN,-3.877014,103.34358,Kabupaten/Kota
+Lamandau,IDN,-1.82324,111.339076,Kabupaten/Kota
+Lamongan,IDN,-7.123023,112.312474,Kabupaten/Kota
+Lampung Barat,IDN,-5.077009,104.075813,Kabupaten/Kota
+Lampung Selatan,IDN,-5.669861,105.468812,Kabupaten/Kota
+Lampung Tengah,IDN,-4.874131,105.176012,Kabupaten/Kota
+Lampung Timur,IDN,-5.120516,105.743749,Kabupaten/Kota
+Lampung Utara,IDN,-4.808389,104.811778,Kabupaten/Kota
+Landak,IDN,0.510879,109.704688,Kabupaten/Kota
+Langkat,IDN,3.760212,98.232574,Kabupaten/Kota
+Lanny Jaya,IDN,-3.957273,138.2032,Kabupaten/Kota
+Lebak,IDN,-6.643306,106.194592,Kabupaten/Kota
+Lebong,IDN,-3.052579,102.213773,Kabupaten/Kota
+Lembata,IDN,-8.375407,123.566025,Kabupaten/Kota
+Lima Puluh Kota,IDN,0.02907,100.555928,Kabupaten/Kota
+Lingga,IDN,-0.394033,104.93272,Kabupaten/Kota
+Lombok Barat,IDN,-8.666361,116.079971,Kabupaten/Kota
+Lombok Tengah,IDN,-8.682431,116.269071,Kabupaten/Kota
+Lombok Timur,IDN,-8.591602,116.560202,Kabupaten/Kota
+Lombok Utara,IDN,-8.345405,116.26107,Kabupaten/Kota
+Lumajang,IDN,-8.1246,113.139497,Kabupaten/Kota
+Luwu,IDN,-3.166639,120.146476,Kabupaten/Kota
+Luwu Timur,IDN,-2.532095,121.131014,Kabupaten/Kota
+Luwu Utara,IDN,-2.406312,120.142141,Kabupaten/Kota
+Madiun,IDN,-7.611818,111.648678,Kabupaten/Kota
+Magelang,IDN,-7.513566,110.244768,Kabupaten/Kota
+Magetan,IDN,-7.653352,111.347392,Kabupaten/Kota
+Mahakam Hulu,IDN,0.665658,114.82823,Kabupaten/Kota
+Majalengka,IDN,-6.80766,108.227728,Kabupaten/Kota
+Majene,IDN,-3.242785,118.936502,Kabupaten/Kota
+Malaka,IDN,-9.546337,124.865814,Kabupaten/Kota
+Malang,IDN,-8.112618,112.623497,Kabupaten/Kota
+Malinau,IDN,2.582303,115.698748,Kabupaten/Kota
+Maluku Barat Daya,IDN,-7.317799,127.907812,Kabupaten/Kota
+Maluku Tengah,IDN,-3.665373,129.006557,Kabupaten/Kota
+Maluku Tenggara,IDN,-5.65514,132.809566,Kabupaten/Kota
+Maluku Tenggara Barat,IDN,-7.500035,131.381936,Kabupaten/Kota
+Mamasa,IDN,-2.99641,119.32367,Kabupaten/Kota
+Mamberamo Raya,IDN,-2.443647,137.976181,Kabupaten/Kota
+Mamberamo Tengah,IDN,-3.625626,139.032523,Kabupaten/Kota
+Mamuju,IDN,-2.427005,118.433217,Kabupaten/Kota
+Mamuju Tengah,IDN,-2.020964,119.501867,Kabupaten/Kota
+Mamuju Utara,IDN,-1.342149,119.5764,Kabupaten/Kota
+Mandailing Natal,IDN,0.779605,99.38878,Kabupaten/Kota
+Manggarai,IDN,-8.578367,120.387286,Kabupaten/Kota
+Manggarai Barat,IDN,-8.574038,119.871353,Kabupaten/Kota
+Manggarai Timur,IDN,-8.57377,120.709112,Kabupaten/Kota
+Manokwari,IDN,-1.001068,133.836764,Kabupaten/Kota
+Manokwari Selatan,IDN,-1.607249,133.966026,Kabupaten/Kota
+Mappi,IDN,-6.247481,139.316628,Kabupaten/Kota
+Maros,IDN,-4.965145,119.719686,Kabupaten/Kota
+Maybrat,IDN,-1.424197,132.367989,Kabupaten/Kota
+Melawi,IDN,-0.735088,111.787196,Kabupaten/Kota
+Mempawah,IDN,0.347267,109.110893,Kabupaten/Kota
+Merangin,IDN,-2.20706,102.086175,Kabupaten/Kota
+Merauke,IDN,-7.869271,139.329837,Kabupaten/Kota
+Mesuji,IDN,-3.973872,105.403779,Kabupaten/Kota
+Mimika,IDN,-4.629948,136.342474,Kabupaten/Kota
+Minahasa,IDN,1.241639,124.814272,Kabupaten/Kota
+Minahasa Selatan,IDN,1.07105,124.52824,Kabupaten/Kota
+Minahasa Tenggara,IDN,0.981827,124.750417,Kabupaten/Kota
+Minahasa Utara,IDN,1.587183,124.959664,Kabupaten/Kota
+Mojokerto,IDN,-7.54112,112.50166,Kabupaten/Kota
+Morowali,IDN,-2.894593,122.310179,Kabupaten/Kota
+Morowali Utara,IDN,-1.846719,121.446943,Kabupaten/Kota
+Muara Enim,IDN,-3.694916,103.997759,Kabupaten/Kota
+Muaro Jambi,IDN,-1.704942,103.782604,Kabupaten/Kota
+Mukomuko,IDN,-2.730636,101.444197,Kabupaten/Kota
+Muna,IDN,-4.871101,122.597269,Kabupaten/Kota
+Muna Barat,IDN,-4.770763,122.414477,Kabupaten/Kota
+Murung Raya,IDN,-0.044399,114.171338,Kabupaten/Kota
+Musi Banyuasin,IDN,-2.495831,103.830431,Kabupaten/Kota
+Musi Rawas,IDN,-3.175197,103.067899,Kabupaten/Kota
+Musi Rawas Utara,IDN,-2.706202,102.716999,Kabupaten/Kota
+Nabire,IDN,-3.206409,135.49659,Kabupaten/Kota
+Nagan Raya,IDN,4.175927,96.505614,Kabupaten/Kota
+Nagekeo,IDN,-8.674446,121.309834,Kabupaten/Kota
+Natuna,IDN,3.626629,108.443478,Kabupaten/Kota
+Nduga,IDN,-4.436155,138.2188,Kabupaten/Kota
+Ngada,IDN,-8.64988,120.997175,Kabupaten/Kota
+Nganjuk,IDN,-7.615142,111.947269,Kabupaten/Kota
+Ngawi,IDN,-7.432491,111.394829,Kabupaten/Kota
+Nias,IDN,1.084309,97.730103,Kabupaten/Kota
+Nias Barat,IDN,0.982317,97.457968,Kabupaten/Kota
+Nias Selatan,IDN,0.197995,98.233615,Kabupaten/Kota
+Nias Utara,IDN,1.310157,97.290168,Kabupaten/Kota
+Nunukan,IDN,3.905472,116.742959,Kabupaten/Kota
+Ogan Ilir,IDN,-3.419661,104.56005,Kabupaten/Kota
+Ogan Komering Ilir,IDN,-3.326558,105.414949,Kabupaten/Kota
+Ogan Komering Ulu,IDN,-4.110514,104.087266,Kabupaten/Kota
+Ogan Komering Ulu Selatan,IDN,-4.567701,103.884625,Kabupaten/Kota
+Ogan Komering Ulu Timur,IDN,-4.106336,104.541437,Kabupaten/Kota
+Pacitan,IDN,-8.101902,111.162651,Kabupaten/Kota
+Padang Lawas,IDN,1.156542,99.801475,Kabupaten/Kota
+Padang Lawas Utara,IDN,1.636409,99.845543,Kabupaten/Kota
+Padang Pariaman,IDN,-0.566716,100.209847,Kabupaten/Kota
+Pakpak Bharat,IDN,2.530278,98.268526,Kabupaten/Kota
+Pamekasan,IDN,-7.070769,113.503536,Kabupaten/Kota
+Pandeglang,IDN,-6.619165,105.637811,Kabupaten/Kota
+Pangandaran,IDN,-7.640455,108.556692,Kabupaten/Kota
+Pangkajene Dan Kepulauan,IDN,-6.124145,118.424454,Kabupaten/Kota
+Paniai,IDN,-3.757797,136.582312,Kabupaten/Kota
+Parigi Moutong,IDN,-0.239167,120.625728,Kabupaten/Kota
+Pasaman,IDN,0.399889,100.047454,Kabupaten/Kota
+Pasaman Barat,IDN,0.187962,99.607742,Kabupaten/Kota
+Paser,IDN,-1.687691,116.107152,Kabupaten/Kota
+Pasuruan,IDN,-7.750564,112.837526,Kabupaten/Kota
+Pati,IDN,-6.706378,111.037064,Kabupaten/Kota
+Pegunungan Arfak,IDN,-1.201804,133.720846,Kabupaten/Kota
+Pegunungan Bintang,IDN,-4.494731,140.478469,Kabupaten/Kota
+Pekalongan,IDN,-7.042449,109.64107,Kabupaten/Kota
+Pelalawan,IDN,0.162517,102.435795,Kabupaten/Kota
+Pemalang,IDN,-7.010427,109.392391,Kabupaten/Kota
+Penajam Paser Utara,IDN,-1.201507,116.645264,Kabupaten/Kota
+Penukal Abab Lematang Ilir,IDN,-3.208402,103.932118,Kabupaten/Kota
+Pesawaran,IDN,-5.482126,105.138531,Kabupaten/Kota
+Pesisir Barat,IDN,-5.40924,104.150986,Kabupaten/Kota
+Pesisir Selatan,IDN,-1.717765,100.790454,Kabupaten/Kota
+Pidie,IDN,5.11325,96.08678,Kabupaten/Kota
+Pidie Jaya,IDN,5.104783,96.193721,Kabupaten/Kota
+Pinrang,IDN,-3.648649,119.607684,Kabupaten/Kota
+Pohuwato,IDN,0.702552,121.647876,Kabupaten/Kota
+Polewali Mandar,IDN,-3.302613,119.195265,Kabupaten/Kota
+Ponorogo,IDN,-7.971231,111.529415,Kabupaten/Kota
+Poso,IDN,-1.673729,120.529729,Kabupaten/Kota
+Pringsewu,IDN,-5.369099,104.91737,Kabupaten/Kota
+Probolinggo,IDN,-7.852011,113.285659,Kabupaten/Kota
+Pulang Pisau,IDN,-2.505421,113.962436,Kabupaten/Kota
+Pulau Morotai,IDN,2.303977,128.409446,Kabupaten/Kota
+Pulau Taliabu,IDN,-1.825644,124.805169,Kabupaten/Kota
+Puncak,IDN,-3.568126,137.416773,Kabupaten/Kota
+Puncak Jaya,IDN,-3.489442,137.844893,Kabupaten/Kota
+Purbalingga,IDN,-7.32734,109.404095,Kabupaten/Kota
+Purwakarta,IDN,-6.592397,107.411274,Kabupaten/Kota
+Purworejo,IDN,-7.70801,109.969964,Kabupaten/Kota
+Raja Ampat,IDN,-0.827206,130.322678,Kabupaten/Kota
+Rejang Lebong,IDN,-3.438161,102.683101,Kabupaten/Kota
+Rembang,IDN,-6.769851,111.46235,Kabupaten/Kota
+Rokan Hilir,IDN,2.070888,100.805356,Kabupaten/Kota
+Rokan Hulu,IDN,0.89326,100.490546,Kabupaten/Kota
+Rote Ndao,IDN,-10.719236,123.041019,Kabupaten/Kota
+Sabu Raijua,IDN,-10.624075,121.638931,Kabupaten/Kota
+Sambas,IDN,1.522652,109.326674,Kabupaten/Kota
+Samosir,IDN,2.555134,98.696778,Kabupaten/Kota
+Sampang,IDN,-7.100681,113.261941,Kabupaten/Kota
+Sanggau,IDN,0.350711,110.444283,Kabupaten/Kota
+Sarmi,IDN,-2.532409,139.066215,Kabupaten/Kota
+Sarolangun,IDN,-2.332305,102.642639,Kabupaten/Kota
+Sekadau,IDN,0.053734,110.925213,Kabupaten/Kota
+Seluma,IDN,-4.080356,102.634506,Kabupaten/Kota
+Semarang,IDN,-7.287793,110.456609,Kabupaten/Kota
+Seram Bagian Barat,IDN,-2.473552,128.203673,Kabupaten/Kota
+Seram Bagian Timur,IDN,-3.880349,130.861132,Kabupaten/Kota
+Serang,IDN,-6.072097,106.118569,Kabupaten/Kota
+Serdang Bedagai,IDN,3.34922,99.031443,Kabupaten/Kota
+Seruyan,IDN,-2.120534,112.128859,Kabupaten/Kota
+Siak,IDN,0.827992,101.903762,Kabupaten/Kota
+Siau Tagulandang Biaro,IDN,2.440446,125.328819,Kabupaten/Kota
+Sidenreng Rappang,IDN,-3.808094,119.997892,Kabupaten/Kota
+Sidoarjo,IDN,-7.455266,112.669178,Kabupaten/Kota
+Sigi,IDN,-1.461591,120.002756,Kabupaten/Kota
+Sijunjung,IDN,-0.648736,101.142917,Kabupaten/Kota
+Sikka,IDN,-8.456986,122.181763,Kabupaten/Kota
+Simalungun,IDN,2.950613,99.049255,Kabupaten/Kota
+Simeulue,IDN,2.538335,96.038212,Kabupaten/Kota
+Sinjai,IDN,-5.197263,120.178419,Kabupaten/Kota
+Sintang,IDN,0.193767,112.108981,Kabupaten/Kota
+Situbondo,IDN,-7.798642,114.019919,Kabupaten/Kota
+Sleman,IDN,-7.689722,110.381275,Kabupaten/Kota
+Solok,IDN,-0.927534,100.837884,Kabupaten/Kota
+Solok Selatan,IDN,-1.364471,101.273583,Kabupaten/Kota
+Soppeng,IDN,-4.318589,119.901187,Kabupaten/Kota
+Sorong,IDN,-1.055324,131.456734,Kabupaten/Kota
+Sorong Selatan,IDN,-1.666021,132.105774,Kabupaten/Kota
+Sragen,IDN,-7.392276,110.96214,Kabupaten/Kota
+Subang,IDN,-6.498141,107.728258,Kabupaten/Kota
+Sukabumi,IDN,-7.076487,106.717661,Kabupaten/Kota
+Sukamara,IDN,-2.560361,111.06732,Kabupaten/Kota
+Sukoharjo,IDN,-7.682848,110.831434,Kabupaten/Kota
+Sumba Barat,IDN,-9.585349,119.343298,Kabupaten/Kota
+Sumba Barat Daya,IDN,-9.544009,119.170324,Kabupaten/Kota
+Sumba Tengah,IDN,-9.593802,119.670976,Kabupaten/Kota
+Sumba Timur,IDN,-9.805338,120.260113,Kabupaten/Kota
+Sumbawa,IDN,-8.616747,117.586445,Kabupaten/Kota
+Sumbawa Barat,IDN,-8.800311,116.90109,Kabupaten/Kota
+Sumedang,IDN,-6.810191,107.9804,Kabupaten/Kota
+Sumenep,IDN,-6.15066,114.923839,Kabupaten/Kota
+Supiori,IDN,-0.015047,135.049618,Kabupaten/Kota
+Tabalong,IDN,-1.836981,115.453872,Kabupaten/Kota
+Tabanan,IDN,-8.438705,115.06646,Kabupaten/Kota
+Takalar,IDN,-5.410903,119.41846,Kabupaten/Kota
+Tambrauw,IDN,-0.809579,132.727298,Kabupaten/Kota
+Tana Tidung,IDN,3.554044,117.25984,Kabupaten/Kota
+Tana Toraja,IDN,-3.056902,119.707132,Kabupaten/Kota
+Tanah Bumbu,IDN,-3.459147,115.667334,Kabupaten/Kota
+Tanah Datar,IDN,-0.469818,100.582798,Kabupaten/Kota
+Tanah Laut,IDN,-3.843636,114.94713,Kabupaten/Kota
+Tangerang,IDN,-6.182114,106.531969,Kabupaten/Kota
+Tanggamus,IDN,-5.521671,104.760893,Kabupaten/Kota
+Tanjung Jabung Barat,IDN,-1.092741,103.109815,Kabupaten/Kota
+Tanjung Jabung Timur,IDN,-1.266223,103.922112,Kabupaten/Kota
+Tapanuli Selatan,IDN,1.551068,99.178021,Kabupaten/Kota
+Tapanuli Tengah,IDN,1.86781,98.59616,Kabupaten/Kota
+Tapanuli Utara,IDN,2.011249,99.06878,Kabupaten/Kota
+Tapin,IDN,-2.867988,115.155134,Kabupaten/Kota
+Tasikmalaya,IDN,-7.427884,108.173458,Kabupaten/Kota
+Tebo,IDN,-1.395238,102.323209,Kabupaten/Kota
+Tegal,IDN,-7.056251,109.155916,Kabupaten/Kota
+Teluk Bintuni,IDN,-2.087035,133.322403,Kabupaten/Kota
+Teluk Wondama,IDN,-2.638386,134.386625,Kabupaten/Kota
+Temanggung,IDN,-7.239899,110.131518,Kabupaten/Kota
+Timor Tengah Selatan,IDN,-9.822514,124.437444,Kabupaten/Kota
+Timor Tengah Utara,IDN,-9.340592,124.473681,Kabupaten/Kota
+Toba Samosir,IDN,2.385582,99.246651,Kabupaten/Kota
+Tojo Una-Una,IDN,-0.872945,121.642809,Kabupaten/Kota
+Toli-Toli,IDN,0.981151,120.657107,Kabupaten/Kota
+Tolikara,IDN,-3.488774,138.403496,Kabupaten/Kota
+Toraja Utara,IDN,-2.899082,119.880345,Kabupaten/Kota
+Trenggalek,IDN,-8.13842,111.618941,Kabupaten/Kota
+Tuban,IDN,-6.9594,111.896033,Kabupaten/Kota
+Tulang Bawang Barat,IDN,-4.432925,105.097802,Kabupaten/Kota
+Tulangbawang,IDN,-4.398716,105.537587,Kabupaten/Kota
+Tulungagung,IDN,-8.072955,111.916659,Kabupaten/Kota
+Waduk Cirata,IDN,-6.755226,107.308727,Kabupaten/Kota
+Wadung Kedungombo,IDN,-7.295065,110.810547,Kabupaten/Kota
+Wajo,IDN,-3.968236,120.164081,Kabupaten/Kota
+Wakatobi,IDN,-5.686189,124.037604,Kabupaten/Kota
+Waropen,IDN,-2.729338,136.696701,Kabupaten/Kota
+Way Kanan,IDN,-4.573297,104.677429,Kabupaten/Kota
+Wonogiri,IDN,-7.962054,111.036738,Kabupaten/Kota
+Wonosobo,IDN,-7.399797,109.90568,Kabupaten/Kota
+Yahukimo,IDN,-4.389107,139.543328,Kabupaten/Kota
+Yalimo,IDN,-3.785127,139.435815,Kabupaten/Kota

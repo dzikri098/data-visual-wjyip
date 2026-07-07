@@ -1,0 +1,3957 @@
+{
+  "metadata": {
+    "source": "GeoBoundaries (geoboundaries.org)",
+    "license": "Creative Commons Attribution 4.0 International",
+    "source_url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/",
+    "generated": "2025",
+    "description": "Data koordinat geografis provinsi dan kabupaten/kota Indonesia",
+    "notes": "Koordinat adalah titik centroid bounding box dari polygon batas wilayah"
+  },
+  "summary": {
+    "total_provinces": 34,
+    "total_regencies": 519
+  },
+  "provinces": [
+    {
+      "id": "ID-AC",
+      "name": "Aceh",
+      "name_en": "Aceh",
+      "iso": "ID-AC",
+      "latitude": 3.955082,
+      "longitude": 96.648632,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-BA",
+      "name": "Bali",
+      "name_en": "Bali",
+      "iso": "ID-BA",
+      "latitude": -8.455371,
+      "longitude": 115.071556,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-BB",
+      "name": "Bangka-Belitung Islands",
+      "name_en": "Bangka-Belitung Islands",
+      "iso": "ID-BB",
+      "latitude": -2.243132,
+      "longitude": 107.190339,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-BT",
+      "name": "Banten",
+      "name_en": "Banten",
+      "iso": "ID-BT",
+      "latitude": -6.42225,
+      "longitude": 105.939785,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-BE",
+      "name": "Bengkulu",
+      "name_en": "Bengkulu",
+      "iso": "ID-BE",
+      "latitude": -3.895649,
+      "longitude": 102.208272,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-YO",
+      "name": "DI Yogyakarta",
+      "name_en": "Special Region of Yogyakarta",
+      "iso": "ID-YO",
+      "latitude": -7.872745,
+      "longitude": 110.421085,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-GO",
+      "name": "Gorontalo",
+      "name_en": "Gorontalo",
+      "iso": "ID-GO",
+      "latitude": 0.67282,
+      "longitude": 122.35396,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-JK",
+      "name": "Jakarta Special Capital Region",
+      "name_en": "Jakarta Special Capital Region",
+      "iso": "ID-JK",
+      "latitude": -6.223342,
+      "longitude": 106.829781,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-JA",
+      "name": "Jambi",
+      "name_en": "Jambi",
+      "iso": "ID-JA",
+      "latitude": -1.758342,
+      "longitude": 102.805965,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-JB",
+      "name": "Jawa Barat",
+      "name_en": "West Java",
+      "iso": "ID-JB",
+      "latitude": -6.867722,
+      "longitude": 107.628825,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-JT",
+      "name": "Jawa Tengah",
+      "name_en": "Central Java",
+      "iso": "ID-JT",
+      "latitude": -6.968829,
+      "longitude": 110.144487,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-JI",
+      "name": "Jawa Timur",
+      "name_en": "East Java",
+      "iso": "ID-JI",
+      "latitude": -6.912027,
+      "longitude": 113.583757,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-KB",
+      "name": "Kalimantan Barat",
+      "name_en": "West Kalimantan",
+      "iso": "ID-KB",
+      "latitude": -0.480249,
+      "longitude": 111.403002,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-KS",
+      "name": "Kalimantan Selatan",
+      "name_en": "South Kalimantan",
+      "iso": "ID-KS",
+      "latitude": -3.201965,
+      "longitude": 115.706712,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-KT",
+      "name": "Kalimantan Tengah",
+      "name_en": "Central Kalimantan",
+      "iso": "ID-KT",
+      "latitude": -1.374344,
+      "longitude": 113.29007,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-KI",
+      "name": "Kalimantan Timur",
+      "name_en": "East Kalimantan",
+      "iso": "ID-KI",
+      "latitude": 0.094767,
+      "longitude": 116.41162,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-KU",
+      "name": "Kalimantan Utara",
+      "name_en": "North Kalimantan",
+      "iso": "ID-KU",
+      "latitude": 2.726682,
+      "longitude": 116.282803,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-KR",
+      "name": "Kepulauan Riau",
+      "name_en": "Riau Islands",
+      "iso": "ID-KR",
+      "latitude": 2.045748,
+      "longitude": 106.229073,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-LA",
+      "name": "Lampung",
+      "name_en": "Lampung",
+      "iso": "ID-LA",
+      "latitude": -4.946146,
+      "longitude": 104.754598,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-MA",
+      "name": "Maluku",
+      "name_en": "Maluku",
+      "iso": "ID-MA",
+      "latitude": -5.535491,
+      "longitude": 130.315709,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-MU",
+      "name": "Maluku Utara",
+      "name_en": "North Maluku",
+      "iso": "ID-MU",
+      "latitude": 0.084152,
+      "longitude": 126.900658,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-NB",
+      "name": "Nusa Tenggara Barat",
+      "name_en": "West Nusa Tenggara",
+      "iso": "ID-NB",
+      "latitude": -8.294176,
+      "longitude": 117.578145,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-NT",
+      "name": "Nusa Tenggara Timur",
+      "name_en": "East Nusa Tenggara",
+      "iso": "ID-NT",
+      "latitude": -9.393055,
+      "longitude": 122.059912,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-PA",
+      "name": "Papua",
+      "name_en": "Papua",
+      "iso": "ID-PA",
+      "latitude": -4.141576,
+      "longitude": 137.614995,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-PB",
+      "name": "Papua Barat",
+      "name_en": "West Papua",
+      "iso": "ID-PB",
+      "latitude": -1.616974,
+      "longitude": 132.27642,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-RI",
+      "name": "Riau",
+      "name_en": "Riau",
+      "iso": "ID-RI",
+      "latitude": 0.717591,
+      "longitude": 101.94306,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-SR",
+      "name": "Sulawesi Barat",
+      "name_en": "West Sulawesi",
+      "iso": "ID-SR",
+      "latitude": -2.215712,
+      "longitude": 119.33258,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-SN",
+      "name": "Sulawesi Selatan",
+      "name_en": "South Sulawesi",
+      "iso": "ID-SN",
+      "latitude": -4.653337,
+      "longitude": 119.746237,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-ST",
+      "name": "Sulawesi Tengah",
+      "name_en": "Central Sulawesi",
+      "iso": "ID-ST",
+      "latitude": -0.953327,
+      "longitude": 121.727909,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-SG",
+      "name": "Sulawesi Tenggara",
+      "name_en": "Southeast Sulawesi",
+      "iso": "ID-SG",
+      "latitude": -4.461649,
+      "longitude": 122.738781,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-SA",
+      "name": "Sulawesi Utara",
+      "name_en": "North Sulawesi",
+      "iso": "ID-SA",
+      "latitude": 2.928825,
+      "longitude": 125.130687,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-SB",
+      "name": "Sumatera Barat",
+      "name_en": "West Sumatra",
+      "iso": "ID-SB",
+      "latitude": -1.226763,
+      "longitude": 100.241232,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-SS",
+      "name": "Sumatera Selatan",
+      "name_en": "South Sumatra",
+      "iso": "ID-SS",
+      "latitude": -3.275032,
+      "longitude": 104.080388,
+      "type": "Provinsi"
+    },
+    {
+      "id": "ID-SU",
+      "name": "Sumatera Utara",
+      "name_en": "North Sumatra",
+      "iso": "ID-SU",
+      "latitude": 1.831672,
+      "longitude": 98.749408,
+      "type": "Provinsi"
+    }
+  ],
+  "regencies": [
+    {
+      "id": 1,
+      "name": "Aceh Barat",
+      "type": "Kabupaten",
+      "latitude": 4.452141,
+      "longitude": 96.185668
+    },
+    {
+      "id": 2,
+      "name": "Aceh Barat Daya",
+      "type": "Kabupaten",
+      "latitude": 3.835735,
+      "longitude": 96.867257
+    },
+    {
+      "id": 3,
+      "name": "Aceh Besar",
+      "type": "Kabupaten",
+      "latitude": 5.408666,
+      "longitude": 95.425966
+    },
+    {
+      "id": 4,
+      "name": "Aceh Jaya",
+      "type": "Kabupaten",
+      "latitude": 4.810818,
+      "longitude": 95.666548
+    },
+    {
+      "id": 5,
+      "name": "Aceh Selatan",
+      "type": "Kabupaten",
+      "latitude": 3.070009,
+      "longitude": 97.424192
+    },
+    {
+      "id": 6,
+      "name": "Aceh Singkil",
+      "type": "Kabupaten",
+      "latitude": 2.306915,
+      "longitude": 97.637141
+    },
+    {
+      "id": 7,
+      "name": "Aceh Tamiang",
+      "type": "Kabupaten",
+      "latitude": 4.203799,
+      "longitude": 98.000983
+    },
+    {
+      "id": 8,
+      "name": "Aceh Tengah",
+      "type": "Kabupaten",
+      "latitude": 4.56251,
+      "longitude": 96.814866
+    },
+    {
+      "id": 9,
+      "name": "Aceh Tenggara",
+      "type": "Kabupaten",
+      "latitude": 3.338029,
+      "longitude": 97.617485
+    },
+    {
+      "id": 10,
+      "name": "Aceh Timur",
+      "type": "Kabupaten",
+      "latitude": 4.702812,
+      "longitude": 97.639237
+    },
+    {
+      "id": 11,
+      "name": "Aceh Utara",
+      "type": "Kabupaten",
+      "latitude": 4.9936,
+      "longitude": 97.150689
+    },
+    {
+      "id": 12,
+      "name": "Agam",
+      "type": "Kabupaten",
+      "latitude": -0.253183,
+      "longitude": 100.153757
+    },
+    {
+      "id": 13,
+      "name": "Alor",
+      "type": "Kabupaten",
+      "latitude": -8.333477,
+      "longitude": 124.475402
+    },
+    {
+      "id": 14,
+      "name": "Asahan",
+      "type": "Kabupaten",
+      "latitude": 2.846892,
+      "longitude": 99.533046
+    },
+    {
+      "id": 15,
+      "name": "Asmat",
+      "type": "Kabupaten",
+      "latitude": -5.582591,
+      "longitude": 138.597424
+    },
+    {
+      "id": 16,
+      "name": "Badung",
+      "type": "Kabupaten",
+      "latitude": -8.544695,
+      "longitude": 115.167576
+    },
+    {
+      "id": 17,
+      "name": "Balangan",
+      "type": "Kabupaten",
+      "latitude": -2.285187,
+      "longitude": 115.586507
+    },
+    {
+      "id": 18,
+      "name": "Bandung",
+      "type": "Kabupaten",
+      "latitude": -7.063472,
+      "longitude": 107.591171
+    },
+    {
+      "id": 19,
+      "name": "Bandung Barat",
+      "type": "Kabupaten",
+      "latitude": -6.905264,
+      "longitude": 107.454231
+    },
+    {
+      "id": 20,
+      "name": "Banggai",
+      "type": "Kabupaten",
+      "latitude": -1.048646,
+      "longitude": 122.650575
+    },
+    {
+      "id": 21,
+      "name": "Banggai Kepulauan",
+      "type": "Kabupaten",
+      "latitude": -1.399208,
+      "longitude": 123.172836
+    },
+    {
+      "id": 22,
+      "name": "Banggai Laut",
+      "type": "Kabupaten",
+      "latitude": -1.859574,
+      "longitude": 123.614734
+    },
+    {
+      "id": 23,
+      "name": "Bangka",
+      "type": "Kabupaten",
+      "latitude": -1.935945,
+      "longitude": 105.941826
+    },
+    {
+      "id": 24,
+      "name": "Bangka Barat",
+      "type": "Kabupaten",
+      "latitude": -1.840589,
+      "longitude": 105.447124
+    },
+    {
+      "id": 25,
+      "name": "Bangka Selatan",
+      "type": "Kabupaten",
+      "latitude": -2.786149,
+      "longitude": 106.490618
+    },
+    {
+      "id": 26,
+      "name": "Bangka Tengah",
+      "type": "Kabupaten",
+      "latitude": -2.432812,
+      "longitude": 106.299331
+    },
+    {
+      "id": 27,
+      "name": "Bangkalan",
+      "type": "Kabupaten",
+      "latitude": -7.046196,
+      "longitude": 112.910568
+    },
+    {
+      "id": 28,
+      "name": "Bangli",
+      "type": "Kabupaten",
+      "latitude": -8.332877,
+      "longitude": 115.345586
+    },
+    {
+      "id": 29,
+      "name": "Banjar",
+      "type": "Kabupaten",
+      "latitude": -3.279448,
+      "longitude": 115.051218
+    },
+    {
+      "id": 30,
+      "name": "Banjarnegara",
+      "type": "Kabupaten",
+      "latitude": -7.355957,
+      "longitude": 109.639572
+    },
+    {
+      "id": 31,
+      "name": "Bantaeng",
+      "type": "Kabupaten",
+      "latitude": -5.471544,
+      "longitude": 119.977716
+    },
+    {
+      "id": 32,
+      "name": "Bantul",
+      "type": "Kabupaten",
+      "latitude": -7.897956,
+      "longitude": 110.362641
+    },
+    {
+      "id": 33,
+      "name": "Banyu Asin",
+      "type": "Kabupaten",
+      "latitude": -2.398691,
+      "longitude": 104.817278
+    },
+    {
+      "id": 34,
+      "name": "Banyumas",
+      "type": "Kabupaten",
+      "latitude": -7.455001,
+      "longitude": 109.168573
+    },
+    {
+      "id": 35,
+      "name": "Banyuwangi",
+      "type": "Kabupaten",
+      "latitude": -8.332513,
+      "longitude": 114.221
+    },
+    {
+      "id": 36,
+      "name": "Barito Kuala",
+      "type": "Kabupaten",
+      "latitude": -3.03015,
+      "longitude": 114.604198
+    },
+    {
+      "id": 37,
+      "name": "Barito Selatan",
+      "type": "Kabupaten",
+      "latitude": -1.964018,
+      "longitude": 115.034508
+    },
+    {
+      "id": 38,
+      "name": "Barito Timur",
+      "type": "Kabupaten",
+      "latitude": -2.014881,
+      "longitude": 115.174648
+    },
+    {
+      "id": 39,
+      "name": "Barito Utara",
+      "type": "Kabupaten",
+      "latitude": -0.739696,
+      "longitude": 115.152091
+    },
+    {
+      "id": 40,
+      "name": "Barru",
+      "type": "Kabupaten",
+      "latitude": -4.433788,
+      "longitude": 119.696707
+    },
+    {
+      "id": 41,
+      "name": "Batang",
+      "type": "Kabupaten",
+      "latitude": -7.032199,
+      "longitude": 109.863384
+    },
+    {
+      "id": 42,
+      "name": "Batang Hari",
+      "type": "Kabupaten",
+      "latitude": -1.853121,
+      "longitude": 102.988379
+    },
+    {
+      "id": 43,
+      "name": "Batu Bara",
+      "type": "Kabupaten",
+      "latitude": 3.229671,
+      "longitude": 99.480008
+    },
+    {
+      "id": 44,
+      "name": "Bekasi",
+      "type": "Kabupaten",
+      "latitude": -6.200084,
+      "longitude": 107.1326
+    },
+    {
+      "id": 45,
+      "name": "Belitung",
+      "type": "Kabupaten",
+      "latitude": -2.939556,
+      "longitude": 107.549799
+    },
+    {
+      "id": 46,
+      "name": "Belitung Timur",
+      "type": "Kabupaten",
+      "latitude": -2.954949,
+      "longitude": 108.299332
+    },
+    {
+      "id": 47,
+      "name": "Belu",
+      "type": "Kabupaten",
+      "latitude": -9.175807,
+      "longitude": 124.992884
+    },
+    {
+      "id": 48,
+      "name": "Bener Meriah",
+      "type": "Kabupaten",
+      "latitude": 4.774794,
+      "longitude": 96.992393
+    },
+    {
+      "id": 49,
+      "name": "Bengkalis",
+      "type": "Kabupaten",
+      "latitude": 1.525227,
+      "longitude": 101.720594
+    },
+    {
+      "id": 50,
+      "name": "Bengkayang",
+      "type": "Kabupaten",
+      "latitude": 1.033073,
+      "longitude": 109.414445
+    },
+    {
+      "id": 51,
+      "name": "Bengkulu Selatan",
+      "type": "Kabupaten",
+      "latitude": -4.358941,
+      "longitude": 103.044223
+    },
+    {
+      "id": 52,
+      "name": "Bengkulu Tengah",
+      "type": "Kabupaten",
+      "latitude": -3.677797,
+      "longitude": 102.409879
+    },
+    {
+      "id": 53,
+      "name": "Bengkulu Utara",
+      "type": "Kabupaten",
+      "latitude": -4.115752,
+      "longitude": 101.998731
+    },
+    {
+      "id": 54,
+      "name": "Berau",
+      "type": "Kabupaten",
+      "latitude": 1.815099,
+      "longitude": 117.582357
+    },
+    {
+      "id": 55,
+      "name": "Biak Numfor",
+      "type": "Kabupaten",
+      "latitude": -1.012912,
+      "longitude": 135.74611
+    },
+    {
+      "id": 56,
+      "name": "Bima",
+      "type": "Kabupaten",
+      "latitude": -8.483268,
+      "longitude": 118.550637
+    },
+    {
+      "id": 57,
+      "name": "Bintan",
+      "type": "Kabupaten",
+      "latitude": 0.913333,
+      "longitude": 105.907928
+    },
+    {
+      "id": 58,
+      "name": "Bireuen",
+      "type": "Kabupaten",
+      "latitude": 5.083564,
+      "longitude": 96.625355
+    },
+    {
+      "id": 59,
+      "name": "Blitar",
+      "type": "Kabupaten",
+      "latitude": -8.131696,
+      "longitude": 112.217266
+    },
+    {
+      "id": 60,
+      "name": "Blora",
+      "type": "Kabupaten",
+      "latitude": -7.110553,
+      "longitude": 111.36821
+    },
+    {
+      "id": 61,
+      "name": "Boalemo",
+      "type": "Kabupaten",
+      "latitude": 0.681626,
+      "longitude": 122.366204
+    },
+    {
+      "id": 62,
+      "name": "Bogor",
+      "type": "Kabupaten",
+      "latitude": -6.545363,
+      "longitude": 106.814096
+    },
+    {
+      "id": 63,
+      "name": "Bojonegoro",
+      "type": "Kabupaten",
+      "latitude": -7.227837,
+      "longitude": 111.794685
+    },
+    {
+      "id": 64,
+      "name": "Bolaang Mongondow",
+      "type": "Kabupaten",
+      "latitude": 0.720654,
+      "longitude": 124.034904
+    },
+    {
+      "id": 65,
+      "name": "Bolaang Mongondow Selatan",
+      "type": "Kabupaten",
+      "latitude": 0.454553,
+      "longitude": 123.978651
+    },
+    {
+      "id": 66,
+      "name": "Bolaang Mongondow Timur",
+      "type": "Kabupaten",
+      "latitude": 0.711548,
+      "longitude": 124.517666
+    },
+    {
+      "id": 67,
+      "name": "Bolaang Mongondow Utara",
+      "type": "Kabupaten",
+      "latitude": 0.760189,
+      "longitude": 123.425774
+    },
+    {
+      "id": 68,
+      "name": "Bombana",
+      "type": "Kabupaten",
+      "latitude": -4.924827,
+      "longitude": 121.809489
+    },
+    {
+      "id": 69,
+      "name": "Bondowoso",
+      "type": "Kabupaten",
+      "latitude": -7.945285,
+      "longitude": 113.936027
+    },
+    {
+      "id": 70,
+      "name": "Bone",
+      "type": "Kabupaten",
+      "latitude": -4.680029,
+      "longitude": 120.089019
+    },
+    {
+      "id": 71,
+      "name": "Bone Bolango",
+      "type": "Kabupaten",
+      "latitude": 0.556186,
+      "longitude": 123.294441
+    },
+    {
+      "id": 72,
+      "name": "Boven Digoel",
+      "type": "Kabupaten",
+      "latitude": -6.153584,
+      "longitude": 140.322217
+    },
+    {
+      "id": 73,
+      "name": "Boyolali",
+      "type": "Kabupaten",
+      "latitude": -7.387092,
+      "longitude": 110.61942
+    },
+    {
+      "id": 74,
+      "name": "Brebes",
+      "type": "Kabupaten",
+      "latitude": -7.053097,
+      "longitude": 108.93423
+    },
+    {
+      "id": 75,
+      "name": "Buleleng",
+      "type": "Kabupaten",
+      "latitude": -8.222463,
+      "longitude": 114.944603
+    },
+    {
+      "id": 76,
+      "name": "Bulukumba",
+      "type": "Kabupaten",
+      "latitude": -5.484124,
+      "longitude": 120.217275
+    },
+    {
+      "id": 77,
+      "name": "Bulungan",
+      "type": "Kabupaten",
+      "latitude": 2.846941,
+      "longitude": 116.987577
+    },
+    {
+      "id": 78,
+      "name": "Bungo",
+      "type": "Kabupaten",
+      "latitude": -1.515752,
+      "longitude": 101.978339
+    },
+    {
+      "id": 79,
+      "name": "Buol",
+      "type": "Kabupaten",
+      "latitude": 0.994226,
+      "longitude": 121.518907
+    },
+    {
+      "id": 80,
+      "name": "Buru",
+      "type": "Kabupaten",
+      "latitude": -3.344873,
+      "longitude": 126.690795
+    },
+    {
+      "id": 81,
+      "name": "Buru Selatan",
+      "type": "Kabupaten",
+      "latitude": -3.508426,
+      "longitude": 126.619598
+    },
+    {
+      "id": 82,
+      "name": "Buton",
+      "type": "Kabupaten",
+      "latitude": -5.368507,
+      "longitude": 122.952214
+    },
+    {
+      "id": 83,
+      "name": "Buton Selatan",
+      "type": "Kabupaten",
+      "latitude": -5.852089,
+      "longitude": 122.644994
+    },
+    {
+      "id": 84,
+      "name": "Buton Tengah",
+      "type": "Kabupaten",
+      "latitude": -5.332643,
+      "longitude": 122.290807
+    },
+    {
+      "id": 85,
+      "name": "Buton Utara",
+      "type": "Kabupaten",
+      "latitude": -4.753485,
+      "longitude": 123.020811
+    },
+    {
+      "id": 86,
+      "name": "Ciamis",
+      "type": "Kabupaten",
+      "latitude": -7.311304,
+      "longitude": 108.446625
+    },
+    {
+      "id": 87,
+      "name": "Cianjur",
+      "type": "Kabupaten",
+      "latitude": -7.053836,
+      "longitude": 107.130444
+    },
+    {
+      "id": 88,
+      "name": "Cilacap",
+      "type": "Kabupaten",
+      "latitude": -7.461793,
+      "longitude": 108.975678
+    },
+    {
+      "id": 89,
+      "name": "Cirebon",
+      "type": "Kabupaten",
+      "latitude": -6.761245,
+      "longitude": 108.585186
+    },
+    {
+      "id": 90,
+      "name": "Dairi",
+      "type": "Kabupaten",
+      "latitude": 2.835384,
+      "longitude": 98.254396
+    },
+    {
+      "id": 91,
+      "name": "Danau",
+      "type": "Kabupaten",
+      "latitude": -1.837251,
+      "longitude": 112.708256
+    },
+    {
+      "id": 92,
+      "name": "Danau Toba",
+      "type": "Kabupaten",
+      "latitude": 2.610336,
+      "longitude": 98.835778
+    },
+    {
+      "id": 93,
+      "name": "Deiyai",
+      "type": "Kabupaten",
+      "latitude": -4.15571,
+      "longitude": 136.408159
+    },
+    {
+      "id": 94,
+      "name": "Deli Serdang",
+      "type": "Kabupaten",
+      "latitude": 3.479872,
+      "longitude": 98.707102
+    },
+    {
+      "id": 95,
+      "name": "Demak",
+      "type": "Kabupaten",
+      "latitude": -6.922893,
+      "longitude": 110.651079
+    },
+    {
+      "id": 96,
+      "name": "Dharmasraya",
+      "type": "Kabupaten",
+      "latitude": -1.250643,
+      "longitude": 101.519325
+    },
+    {
+      "id": 97,
+      "name": "Dogiyai",
+      "type": "Kabupaten",
+      "latitude": -3.999397,
+      "longitude": 135.63729
+    },
+    {
+      "id": 98,
+      "name": "Dompu",
+      "type": "Kabupaten",
+      "latitude": -8.493799,
+      "longitude": 118.116749
+    },
+    {
+      "id": 99,
+      "name": "Donggala",
+      "type": "Kabupaten",
+      "latitude": -0.350993,
+      "longitude": 119.825056
+    },
+    {
+      "id": 100,
+      "name": "Empat Lawang",
+      "type": "Kabupaten",
+      "latitude": -3.717045,
+      "longitude": 102.906597
+    },
+    {
+      "id": 101,
+      "name": "Ende",
+      "type": "Kabupaten",
+      "latitude": -8.673623,
+      "longitude": 121.710346
+    },
+    {
+      "id": 102,
+      "name": "Enrekang",
+      "type": "Kabupaten",
+      "latitude": -3.532093,
+      "longitude": 119.892275
+    },
+    {
+      "id": 103,
+      "name": "Fakfak",
+      "type": "Kabupaten",
+      "latitude": -3.202963,
+      "longitude": 132.838646
+    },
+    {
+      "id": 104,
+      "name": "Flores Timur",
+      "type": "Kabupaten",
+      "latitude": -8.350239,
+      "longitude": 122.994027
+    },
+    {
+      "id": 105,
+      "name": "Garut",
+      "type": "Kabupaten",
+      "latitude": -7.342926,
+      "longitude": 107.778154
+    },
+    {
+      "id": 106,
+      "name": "Gayo Lues",
+      "type": "Kabupaten",
+      "latitude": 3.981049,
+      "longitude": 97.323527
+    },
+    {
+      "id": 107,
+      "name": "Gianyar",
+      "type": "Kabupaten",
+      "latitude": -8.481851,
+      "longitude": 115.298121
+    },
+    {
+      "id": 108,
+      "name": "Gorontalo",
+      "type": "Kabupaten",
+      "latitude": 0.702091,
+      "longitude": 122.66266
+    },
+    {
+      "id": 109,
+      "name": "Gorontalo Utara",
+      "type": "Kabupaten",
+      "latitude": 0.865079,
+      "longitude": 122.628408
+    },
+    {
+      "id": 110,
+      "name": "Gowa",
+      "type": "Kabupaten",
+      "latitude": -5.330119,
+      "longitude": 119.697897
+    },
+    {
+      "id": 111,
+      "name": "Gresik",
+      "type": "Kabupaten",
+      "latitude": -6.561616,
+      "longitude": 112.57156
+    },
+    {
+      "id": 112,
+      "name": "Grobogan",
+      "type": "Kabupaten",
+      "latitude": -7.097925,
+      "longitude": 110.8942
+    },
+    {
+      "id": 113,
+      "name": "Gunung Kidul",
+      "type": "Kabupaten",
+      "latitude": -7.993094,
+      "longitude": 110.581935
+    },
+    {
+      "id": 114,
+      "name": "Gunung Mas",
+      "type": "Kabupaten",
+      "latitude": -0.986919,
+      "longitude": 113.51306
+    },
+    {
+      "id": 115,
+      "name": "Halmahera Barat",
+      "type": "Kabupaten",
+      "latitude": 1.358923,
+      "longitude": 127.592954
+    },
+    {
+      "id": 116,
+      "name": "Halmahera Selatan",
+      "type": "Kabupaten",
+      "latitude": -0.745742,
+      "longitude": 127.812992
+    },
+    {
+      "id": 117,
+      "name": "Halmahera Tengah",
+      "type": "Kabupaten",
+      "latitude": 0.221126,
+      "longitude": 128.713044
+    },
+    {
+      "id": 118,
+      "name": "Halmahera Timur",
+      "type": "Kabupaten",
+      "latitude": 1.002923,
+      "longitude": 128.224785
+    },
+    {
+      "id": 119,
+      "name": "Halmahera Utara",
+      "type": "Kabupaten",
+      "latitude": 1.559536,
+      "longitude": 127.834899
+    },
+    {
+      "id": 120,
+      "name": "Hulu Sungai Selatan",
+      "type": "Kabupaten",
+      "latitude": -2.718126,
+      "longitude": 115.232875
+    },
+    {
+      "id": 121,
+      "name": "Hulu Sungai Tengah",
+      "type": "Kabupaten",
+      "latitude": -2.611486,
+      "longitude": 115.524203
+    },
+    {
+      "id": 122,
+      "name": "Hulu Sungai Utara",
+      "type": "Kabupaten",
+      "latitude": -2.429751,
+      "longitude": 115.131472
+    },
+    {
+      "id": 123,
+      "name": "Humbang Hasundutan",
+      "type": "Kabupaten",
+      "latitude": 2.238298,
+      "longitude": 98.607129
+    },
+    {
+      "id": 124,
+      "name": "Hutan",
+      "type": "Kabupaten",
+      "latitude": -7.172585,
+      "longitude": 110.358277
+    },
+    {
+      "id": 125,
+      "name": "Indragiri Hilir",
+      "type": "Kabupaten",
+      "latitude": -0.292449,
+      "longitude": 103.18481
+    },
+    {
+      "id": 126,
+      "name": "Indragiri Hulu",
+      "type": "Kabupaten",
+      "latitude": -0.492559,
+      "longitude": 102.248466
+    },
+    {
+      "id": 127,
+      "name": "Indramayu",
+      "type": "Kabupaten",
+      "latitude": -6.449491,
+      "longitude": 108.194889
+    },
+    {
+      "id": 128,
+      "name": "Intan Jaya",
+      "type": "Kabupaten",
+      "latitude": -3.408609,
+      "longitude": 136.742529
+    },
+    {
+      "id": 129,
+      "name": "Jayapura",
+      "type": "Kabupaten",
+      "latitude": -3.03624,
+      "longitude": 140.037773
+    },
+    {
+      "id": 130,
+      "name": "Jayawijaya",
+      "type": "Kabupaten",
+      "latitude": -4.122578,
+      "longitude": 138.977565
+    },
+    {
+      "id": 131,
+      "name": "Jember",
+      "type": "Kabupaten",
+      "latitude": -8.265633,
+      "longitude": 113.652912
+    },
+    {
+      "id": 132,
+      "name": "Jembrana",
+      "type": "Kabupaten",
+      "latitude": -8.31414,
+      "longitude": 114.684325
+    },
+    {
+      "id": 133,
+      "name": "Jeneponto",
+      "type": "Kabupaten",
+      "latitude": -5.544826,
+      "longitude": 119.712021
+    },
+    {
+      "id": 134,
+      "name": "Jepara",
+      "type": "Kabupaten",
+      "latitude": -6.261028,
+      "longitude": 110.569737
+    },
+    {
+      "id": 135,
+      "name": "Jombang",
+      "type": "Kabupaten",
+      "latitude": -7.561479,
+      "longitude": 112.259231
+    },
+    {
+      "id": 136,
+      "name": "Kaimana",
+      "type": "Kabupaten",
+      "latitude": -3.548338,
+      "longitude": 134.034774
+    },
+    {
+      "id": 137,
+      "name": "Kampar",
+      "type": "Kabupaten",
+      "latitude": 0.320341,
+      "longitude": 101.061364
+    },
+    {
+      "id": 138,
+      "name": "Kapuas",
+      "type": "Kabupaten",
+      "latitude": -1.917991,
+      "longitude": 114.22215
+    },
+    {
+      "id": 139,
+      "name": "Kapuas Hulu",
+      "type": "Kabupaten",
+      "latitude": 0.834058,
+      "longitude": 112.876572
+    },
+    {
+      "id": 140,
+      "name": "Karang Asem",
+      "type": "Kabupaten",
+      "latitude": -8.358686,
+      "longitude": 115.551207
+    },
+    {
+      "id": 141,
+      "name": "Karanganyar",
+      "type": "Kabupaten",
+      "latitude": -7.619598,
+      "longitude": 110.951425
+    },
+    {
+      "id": 142,
+      "name": "Karawang",
+      "type": "Kabupaten",
+      "latitude": -6.265328,
+      "longitude": 107.36398
+    },
+    {
+      "id": 143,
+      "name": "Karimun",
+      "type": "Kabupaten",
+      "latitude": 0.835693,
+      "longitude": 103.633028
+    },
+    {
+      "id": 144,
+      "name": "Karo",
+      "type": "Kabupaten",
+      "latitude": 3.099626,
+      "longitude": 98.249726
+    },
+    {
+      "id": 145,
+      "name": "Katingan",
+      "type": "Kabupaten",
+      "latitude": -1.875477,
+      "longitude": 112.933167
+    },
+    {
+      "id": 146,
+      "name": "Kaur",
+      "type": "Kabupaten",
+      "latitude": -4.590561,
+      "longitude": 103.416841
+    },
+    {
+      "id": 147,
+      "name": "Kayong Utara",
+      "type": "Kabupaten",
+      "latitude": -1.247658,
+      "longitude": 109.574453
+    },
+    {
+      "id": 148,
+      "name": "Kebumen",
+      "type": "Kabupaten",
+      "latitude": -7.643908,
+      "longitude": 109.609325
+    },
+    {
+      "id": 149,
+      "name": "Kediri",
+      "type": "Kabupaten",
+      "latitude": -7.801563,
+      "longitude": 112.109619
+    },
+    {
+      "id": 150,
+      "name": "Keerom",
+      "type": "Kabupaten",
+      "latitude": -3.326663,
+      "longitude": 140.652999
+    },
+    {
+      "id": 151,
+      "name": "Kendal",
+      "type": "Kabupaten",
+      "latitude": -7.018768,
+      "longitude": 110.1394
+    },
+    {
+      "id": 152,
+      "name": "Kepahiang",
+      "type": "Kabupaten",
+      "latitude": -3.647536,
+      "longitude": 102.627774
+    },
+    {
+      "id": 153,
+      "name": "Kepulauan Anambas",
+      "type": "Kabupaten",
+      "latitude": 2.903613,
+      "longitude": 106.04109
+    },
+    {
+      "id": 154,
+      "name": "Kepulauan Aru",
+      "type": "Kabupaten",
+      "latitude": -6.212611,
+      "longitude": 134.479821
+    },
+    {
+      "id": 155,
+      "name": "Kepulauan Mentawai",
+      "type": "Kabupaten",
+      "latitude": -2.461075,
+      "longitude": 99.825395
+    },
+    {
+      "id": 156,
+      "name": "Kepulauan Meranti",
+      "type": "Kabupaten",
+      "latitude": 1.051971,
+      "longitude": 102.721647
+    },
+    {
+      "id": 157,
+      "name": "Kepulauan Sangihe",
+      "type": "Kabupaten",
+      "latitude": 3.901515,
+      "longitude": 125.526826
+    },
+    {
+      "id": 158,
+      "name": "Kepulauan Selayar",
+      "type": "Kabupaten",
+      "latitude": -6.627151,
+      "longitude": 121.054868
+    },
+    {
+      "id": 159,
+      "name": "Kepulauan Seribu",
+      "type": "Kabupaten",
+      "latitude": -5.612241,
+      "longitude": 106.615506
+    },
+    {
+      "id": 160,
+      "name": "Kepulauan Sula",
+      "type": "Kabupaten",
+      "latitude": -2.114435,
+      "longitude": 125.907376
+    },
+    {
+      "id": 161,
+      "name": "Kepulauan Talaud",
+      "type": "Kabupaten",
+      "latitude": 4.646704,
+      "longitude": 126.870428
+    },
+    {
+      "id": 162,
+      "name": "Kepulauan Yapen",
+      "type": "Kabupaten",
+      "latitude": -1.720018,
+      "longitude": 136.032074
+    },
+    {
+      "id": 163,
+      "name": "Kerinci",
+      "type": "Kabupaten",
+      "latitude": -2.061234,
+      "longitude": 101.482954
+    },
+    {
+      "id": 164,
+      "name": "Ketapang",
+      "type": "Kabupaten",
+      "latitude": -1.696742,
+      "longitude": 110.590441
+    },
+    {
+      "id": 165,
+      "name": "Klaten",
+      "type": "Kabupaten",
+      "latitude": -7.674801,
+      "longitude": 110.622911
+    },
+    {
+      "id": 166,
+      "name": "Klungkung",
+      "type": "Kabupaten",
+      "latitude": -8.639687,
+      "longitude": 115.492049
+    },
+    {
+      "id": 167,
+      "name": "Kolaka",
+      "type": "Kabupaten",
+      "latitude": -4.101748,
+      "longitude": 121.455488
+    },
+    {
+      "id": 168,
+      "name": "Kolaka Timur",
+      "type": "Kabupaten",
+      "latitude": -3.819644,
+      "longitude": 121.567278
+    },
+    {
+      "id": 169,
+      "name": "Kolaka Utara",
+      "type": "Kabupaten",
+      "latitude": -3.263436,
+      "longitude": 121.153359
+    },
+    {
+      "id": 170,
+      "name": "Konawe",
+      "type": "Kabupaten",
+      "latitude": -3.512911,
+      "longitude": 122.042164
+    },
+    {
+      "id": 171,
+      "name": "Konawe Kepulauan",
+      "type": "Kabupaten",
+      "latitude": -4.119353,
+      "longitude": 123.097295
+    },
+    {
+      "id": 172,
+      "name": "Konawe Selatan",
+      "type": "Kabupaten",
+      "latitude": -4.260075,
+      "longitude": 122.407931
+    },
+    {
+      "id": 173,
+      "name": "Konawe Utara",
+      "type": "Kabupaten",
+      "latitude": -3.419487,
+      "longitude": 121.957189
+    },
+    {
+      "id": 174,
+      "name": "Kota Ambon",
+      "type": "Kota",
+      "latitude": -3.683689,
+      "longitude": 128.16471
+    },
+    {
+      "id": 175,
+      "name": "Kota Balikpapan",
+      "type": "Kota",
+      "latitude": -1.160813,
+      "longitude": 116.869323
+    },
+    {
+      "id": 176,
+      "name": "Kota Banda Aceh",
+      "type": "Kota",
+      "latitude": 5.561845,
+      "longitude": 95.328702
+    },
+    {
+      "id": 177,
+      "name": "Kota Bandar Lampung",
+      "type": "Kota",
+      "latitude": -5.428656,
+      "longitude": 105.267475
+    },
+    {
+      "id": 178,
+      "name": "Kota Bandung",
+      "type": "Kota",
+      "latitude": -6.90331,
+      "longitude": 107.642621
+    },
+    {
+      "id": 179,
+      "name": "Kota Banjar",
+      "type": "Kota",
+      "latitude": -7.380539,
+      "longitude": 108.566071
+    },
+    {
+      "id": 180,
+      "name": "Kota Banjar Baru",
+      "type": "Kota",
+      "latitude": -3.483889,
+      "longitude": 114.814133
+    },
+    {
+      "id": 181,
+      "name": "Kota Banjarmasin",
+      "type": "Kota",
+      "latitude": -3.324683,
+      "longitude": 114.590768
+    },
+    {
+      "id": 182,
+      "name": "Kota Baru",
+      "type": "Kota",
+      "latitude": -3.525265,
+      "longitude": 116.035612
+    },
+    {
+      "id": 183,
+      "name": "Kota Batam",
+      "type": "Kota",
+      "latitude": 0.834432,
+      "longitude": 104.013243
+    },
+    {
+      "id": 184,
+      "name": "Kota Batu",
+      "type": "Kota",
+      "latitude": -7.833696,
+      "longitude": 112.534171
+    },
+    {
+      "id": 185,
+      "name": "Kota Baubau",
+      "type": "Kota",
+      "latitude": -5.423213,
+      "longitude": 122.662797
+    },
+    {
+      "id": 186,
+      "name": "Kota Bekasi",
+      "type": "Kota",
+      "latitude": -6.284977,
+      "longitude": 106.970127
+    },
+    {
+      "id": 187,
+      "name": "Kota Bengkulu",
+      "type": "Kota",
+      "latitude": -3.835987,
+      "longitude": 102.32646
+    },
+    {
+      "id": 188,
+      "name": "Kota Bima",
+      "type": "Kota",
+      "latitude": -8.440819,
+      "longitude": 118.797032
+    },
+    {
+      "id": 189,
+      "name": "Kota Binjai",
+      "type": "Kota",
+      "latitude": 3.600218,
+      "longitude": 98.488723
+    },
+    {
+      "id": 190,
+      "name": "Kota Bitung",
+      "type": "Kota",
+      "latitude": 1.491392,
+      "longitude": 125.163438
+    },
+    {
+      "id": 191,
+      "name": "Kota Blitar",
+      "type": "Kota",
+      "latitude": -8.096169,
+      "longitude": 112.166526
+    },
+    {
+      "id": 192,
+      "name": "Kota Bogor",
+      "type": "Kota",
+      "latitude": -6.595193,
+      "longitude": 106.791892
+    },
+    {
+      "id": 193,
+      "name": "Kota Bontang",
+      "type": "Kota",
+      "latitude": 0.111764,
+      "longitude": 117.459175
+    },
+    {
+      "id": 194,
+      "name": "Kota Bukittinggi",
+      "type": "Kota",
+      "latitude": -0.299229,
+      "longitude": 100.369072
+    },
+    {
+      "id": 195,
+      "name": "Kota Cilegon",
+      "type": "Kota",
+      "latitude": -5.978372,
+      "longitude": 106.004847
+    },
+    {
+      "id": 196,
+      "name": "Kota Cimahi",
+      "type": "Kota",
+      "latitude": -6.882341,
+      "longitude": 107.543257
+    },
+    {
+      "id": 197,
+      "name": "Kota Cirebon",
+      "type": "Kota",
+      "latitude": -6.743688,
+      "longitude": 108.556978
+    },
+    {
+      "id": 198,
+      "name": "Kota Denpasar",
+      "type": "Kota",
+      "latitude": -8.672023,
+      "longitude": 115.224194
+    },
+    {
+      "id": 199,
+      "name": "Kota Depok",
+      "type": "Kota",
+      "latitude": -6.387849,
+      "longitude": 106.817798
+    },
+    {
+      "id": 200,
+      "name": "Kota Dumai",
+      "type": "Kota",
+      "latitude": 1.85319,
+      "longitude": 101.368731
+    },
+    {
+      "id": 201,
+      "name": "Kota Gorontalo",
+      "type": "Kota",
+      "latitude": 0.534478,
+      "longitude": 123.047554
+    },
+    {
+      "id": 202,
+      "name": "Kota Gunungsitoli",
+      "type": "Kota",
+      "latitude": 1.252035,
+      "longitude": 97.580451
+    },
+    {
+      "id": 203,
+      "name": "Kota Jakarta Barat",
+      "type": "Kota",
+      "latitude": -6.161314,
+      "longitude": 106.75726
+    },
+    {
+      "id": 204,
+      "name": "Kota Jakarta Pusat",
+      "type": "Kota",
+      "latitude": -6.182313,
+      "longitude": 106.836616
+    },
+    {
+      "id": 205,
+      "name": "Kota Jakarta Selatan",
+      "type": "Kota",
+      "latitude": -6.284106,
+      "longitude": 106.80208
+    },
+    {
+      "id": 206,
+      "name": "Kota Jakarta Timur",
+      "type": "Kota",
+      "latitude": -6.261126,
+      "longitude": 106.905083
+    },
+    {
+      "id": 207,
+      "name": "Kota Jakarta Utara",
+      "type": "Kota",
+      "latitude": -6.136074,
+      "longitude": 106.842102
+    },
+    {
+      "id": 208,
+      "name": "Kota Jambi",
+      "type": "Kota",
+      "latitude": -1.62061,
+      "longitude": 103.603115
+    },
+    {
+      "id": 209,
+      "name": "Kota Jayapura",
+      "type": "Kota",
+      "latitude": -2.651443,
+      "longitude": 140.807037
+    },
+    {
+      "id": 210,
+      "name": "Kota Kediri",
+      "type": "Kota",
+      "latitude": -7.823031,
+      "longitude": 112.017898
+    },
+    {
+      "id": 211,
+      "name": "Kota Kendari",
+      "type": "Kota",
+      "latitude": -4.000231,
+      "longitude": 122.545496
+    },
+    {
+      "id": 212,
+      "name": "Kota Kotamobagu",
+      "type": "Kota",
+      "latitude": 0.711246,
+      "longitude": 124.316249
+    },
+    {
+      "id": 213,
+      "name": "Kota Kupang",
+      "type": "Kota",
+      "latitude": -10.211415,
+      "longitude": 123.605385
+    },
+    {
+      "id": 214,
+      "name": "Kota Langsa",
+      "type": "Kota",
+      "latitude": 4.484776,
+      "longitude": 97.98158
+    },
+    {
+      "id": 215,
+      "name": "Kota Lhokseumawe",
+      "type": "Kota",
+      "latitude": 5.162017,
+      "longitude": 97.10268
+    },
+    {
+      "id": 216,
+      "name": "Kota Lubuklinggau",
+      "type": "Kota",
+      "latitude": -3.253772,
+      "longitude": 102.86214
+    },
+    {
+      "id": 217,
+      "name": "Kota Madiun",
+      "type": "Kota",
+      "latitude": -7.637844,
+      "longitude": 111.52751
+    },
+    {
+      "id": 218,
+      "name": "Kota Magelang",
+      "type": "Kota",
+      "latitude": -7.472619,
+      "longitude": 110.219757
+    },
+    {
+      "id": 219,
+      "name": "Kota Makassar",
+      "type": "Kota",
+      "latitude": -5.119595,
+      "longitude": 119.402627
+    },
+    {
+      "id": 220,
+      "name": "Kota Malang",
+      "type": "Kota",
+      "latitude": -7.981298,
+      "longitude": 112.631926
+    },
+    {
+      "id": 221,
+      "name": "Kota Manado",
+      "type": "Kota",
+      "latitude": 1.539318,
+      "longitude": 124.807425
+    },
+    {
+      "id": 222,
+      "name": "Kota Mataram",
+      "type": "Kota",
+      "latitude": -8.588686,
+      "longitude": 116.120091
+    },
+    {
+      "id": 223,
+      "name": "Kota Medan",
+      "type": "Kota",
+      "latitude": 3.642367,
+      "longitude": 98.669494
+    },
+    {
+      "id": 224,
+      "name": "Kota Metro",
+      "type": "Kota",
+      "latitude": -5.118449,
+      "longitude": 105.310587
+    },
+    {
+      "id": 225,
+      "name": "Kota Mojokerto",
+      "type": "Kota",
+      "latitude": -7.470743,
+      "longitude": 112.437342
+    },
+    {
+      "id": 226,
+      "name": "Kota Padang",
+      "type": "Kota",
+      "latitude": -0.936426,
+      "longitude": 100.331519
+    },
+    {
+      "id": 227,
+      "name": "Kota Padang Panjang",
+      "type": "Kota",
+      "latitude": -0.469531,
+      "longitude": 100.401337
+    },
+    {
+      "id": 228,
+      "name": "Kota Padangsidimpuan",
+      "type": "Kota",
+      "latitude": 1.386855,
+      "longitude": 99.285814
+    },
+    {
+      "id": 229,
+      "name": "Kota Pagar Alam",
+      "type": "Kota",
+      "latitude": -4.121448,
+      "longitude": 103.268393
+    },
+    {
+      "id": 230,
+      "name": "Kota Palangka Raya",
+      "type": "Kota",
+      "latitude": -2.01117,
+      "longitude": 113.794404
+    },
+    {
+      "id": 231,
+      "name": "Kota Palembang",
+      "type": "Kota",
+      "latitude": -2.979449,
+      "longitude": 104.744217
+    },
+    {
+      "id": 232,
+      "name": "Kota Palopo",
+      "type": "Kota",
+      "latitude": -2.986773,
+      "longitude": 120.140551
+    },
+    {
+      "id": 233,
+      "name": "Kota Palu",
+      "type": "Kota",
+      "latitude": -0.789562,
+      "longitude": 119.899274
+    },
+    {
+      "id": 234,
+      "name": "Kota Pangkal Pinang",
+      "type": "Kota",
+      "latitude": -2.109297,
+      "longitude": 106.111098
+    },
+    {
+      "id": 235,
+      "name": "Kota Parepare",
+      "type": "Kota",
+      "latitude": -4.02035,
+      "longitude": 119.666122
+    },
+    {
+      "id": 236,
+      "name": "Kota Pariaman",
+      "type": "Kota",
+      "latitude": -0.612028,
+      "longitude": 100.128401
+    },
+    {
+      "id": 237,
+      "name": "Kota Pasuruan",
+      "type": "Kota",
+      "latitude": -7.651848,
+      "longitude": 112.912157
+    },
+    {
+      "id": 238,
+      "name": "Kota Payakumbuh",
+      "type": "Kota",
+      "latitude": -0.229496,
+      "longitude": 100.632753
+    },
+    {
+      "id": 239,
+      "name": "Kota Pekalongan",
+      "type": "Kota",
+      "latitude": -6.893821,
+      "longitude": 109.678349
+    },
+    {
+      "id": 240,
+      "name": "Kota Pekanbaru",
+      "type": "Kota",
+      "latitude": 0.554698,
+      "longitude": 101.459472
+    },
+    {
+      "id": 241,
+      "name": "Kota Pematang Siantar",
+      "type": "Kota",
+      "latitude": 2.954586,
+      "longitude": 99.063494
+    },
+    {
+      "id": 242,
+      "name": "Kota Pontianak",
+      "type": "Kota",
+      "latitude": -0.029658,
+      "longitude": 109.32811
+    },
+    {
+      "id": 243,
+      "name": "Kota Prabumulih",
+      "type": "Kota",
+      "latitude": -3.454693,
+      "longitude": 104.238322
+    },
+    {
+      "id": 244,
+      "name": "Kota Probolinggo",
+      "type": "Kota",
+      "latitude": -7.771289,
+      "longitude": 113.202637
+    },
+    {
+      "id": 245,
+      "name": "Kota Sabang",
+      "type": "Kota",
+      "latitude": 5.924349,
+      "longitude": 95.245574
+    },
+    {
+      "id": 246,
+      "name": "Kota Salatiga",
+      "type": "Kota",
+      "latitude": -7.337387,
+      "longitude": 110.501594
+    },
+    {
+      "id": 247,
+      "name": "Kota Samarinda",
+      "type": "Kota",
+      "latitude": -0.509686,
+      "longitude": 117.175529
+    },
+    {
+      "id": 248,
+      "name": "Kota Sawah Lunto",
+      "type": "Kota",
+      "latitude": -0.661471,
+      "longitude": 100.75663
+    },
+    {
+      "id": 249,
+      "name": "Kota Semarang",
+      "type": "Kota",
+      "latitude": -7.02305,
+      "longitude": 110.387242
+    },
+    {
+      "id": 250,
+      "name": "Kota Serang",
+      "type": "Kota",
+      "latitude": -6.100279,
+      "longitude": 106.16059
+    },
+    {
+      "id": 251,
+      "name": "Kota Sibolga",
+      "type": "Kota",
+      "latitude": 1.730832,
+      "longitude": 98.78406
+    },
+    {
+      "id": 252,
+      "name": "Kota Singkawang",
+      "type": "Kota",
+      "latitude": 0.891032,
+      "longitude": 109.0256
+    },
+    {
+      "id": 253,
+      "name": "Kota Solok",
+      "type": "Kota",
+      "latitude": -0.77888,
+      "longitude": 100.615123
+    },
+    {
+      "id": 254,
+      "name": "Kota Sorong",
+      "type": "Kota",
+      "latitude": -0.866106,
+      "longitude": 131.309422
+    },
+    {
+      "id": 255,
+      "name": "Kota Subulussalam",
+      "type": "Kota",
+      "latitude": 2.756138,
+      "longitude": 97.941669
+    },
+    {
+      "id": 256,
+      "name": "Kota Sukabumi",
+      "type": "Kota",
+      "latitude": -6.935711,
+      "longitude": 106.915767
+    },
+    {
+      "id": 257,
+      "name": "Kota Sungai Penuh",
+      "type": "Kota",
+      "latitude": -2.138307,
+      "longitude": 101.348889
+    },
+    {
+      "id": 258,
+      "name": "Kota Surabaya",
+      "type": "Kota",
+      "latitude": -7.273623,
+      "longitude": 112.719172
+    },
+    {
+      "id": 259,
+      "name": "Kota Surakarta",
+      "type": "Kota",
+      "latitude": -7.559209,
+      "longitude": 110.819034
+    },
+    {
+      "id": 260,
+      "name": "Kota Tangerang",
+      "type": "Kota",
+      "latitude": -6.176683,
+      "longitude": 106.650034
+    },
+    {
+      "id": 261,
+      "name": "Kota Tangerang Selatan",
+      "type": "Kota",
+      "latitude": -6.295598,
+      "longitude": 106.708313
+    },
+    {
+      "id": 262,
+      "name": "Kota Tanjung Balai",
+      "type": "Kota",
+      "latitude": 2.972788,
+      "longitude": 99.7954
+    },
+    {
+      "id": 263,
+      "name": "Kota Tanjung Pinang",
+      "type": "Kota",
+      "latitude": 0.914967,
+      "longitude": 104.444659
+    },
+    {
+      "id": 264,
+      "name": "Kota Tarakan",
+      "type": "Kota",
+      "latitude": 3.341008,
+      "longitude": 117.591872
+    },
+    {
+      "id": 265,
+      "name": "Kota Tasikmalaya",
+      "type": "Kota",
+      "latitude": -7.359982,
+      "longitude": 108.231339
+    },
+    {
+      "id": 266,
+      "name": "Kota Tebing Tinggi",
+      "type": "Kota",
+      "latitude": 3.328067,
+      "longitude": 99.154126
+    },
+    {
+      "id": 267,
+      "name": "Kota Tegal",
+      "type": "Kota",
+      "latitude": -6.869785,
+      "longitude": 109.118277
+    },
+    {
+      "id": 268,
+      "name": "Kota Ternate",
+      "type": "Kota",
+      "latitude": 0.892851,
+      "longitude": 126.783463
+    },
+    {
+      "id": 269,
+      "name": "Kota Tidore Kepulauan",
+      "type": "Kota",
+      "latitude": 0.390061,
+      "longitude": 127.596812
+    },
+    {
+      "id": 270,
+      "name": "Kota Tomohon",
+      "type": "Kota",
+      "latitude": 1.329318,
+      "longitude": 124.816627
+    },
+    {
+      "id": 271,
+      "name": "Kota Tual",
+      "type": "Kota",
+      "latitude": -5.448955,
+      "longitude": 132.371403
+    },
+    {
+      "id": 272,
+      "name": "Kota Yogyakarta",
+      "type": "Kota",
+      "latitude": -7.803251,
+      "longitude": 110.374845
+    },
+    {
+      "id": 273,
+      "name": "Kotawaringin Barat",
+      "type": "Kota",
+      "latitude": -2.548307,
+      "longitude": 111.677653
+    },
+    {
+      "id": 274,
+      "name": "Kotawaringin Timur",
+      "type": "Kota",
+      "latitude": -2.229875,
+      "longitude": 112.677634
+    },
+    {
+      "id": 275,
+      "name": "Kuantan Singingi",
+      "type": "Kabupaten",
+      "latitude": -0.493818,
+      "longitude": 101.476581
+    },
+    {
+      "id": 276,
+      "name": "Kubu Raya",
+      "type": "Kabupaten",
+      "latitude": -0.378998,
+      "longitude": 109.513213
+    },
+    {
+      "id": 277,
+      "name": "Kudus",
+      "type": "Kabupaten",
+      "latitude": -6.79765,
+      "longitude": 110.867979
+    },
+    {
+      "id": 278,
+      "name": "Kulon Progo",
+      "type": "Kabupaten",
+      "latitude": -7.812577,
+      "longitude": 110.138663
+    },
+    {
+      "id": 279,
+      "name": "Kuningan",
+      "type": "Kabupaten",
+      "latitude": -6.987564,
+      "longitude": 108.586902
+    },
+    {
+      "id": 280,
+      "name": "Kupang",
+      "type": "Kabupaten",
+      "latitude": -9.812401,
+      "longitude": 123.748671
+    },
+    {
+      "id": 281,
+      "name": "Kutai Barat",
+      "type": "Kabupaten",
+      "latitude": -0.471243,
+      "longitude": 115.871886
+    },
+    {
+      "id": 282,
+      "name": "Kutai Kartanegara",
+      "type": "Kabupaten",
+      "latitude": 0.19498,
+      "longitude": 116.545011
+    },
+    {
+      "id": 283,
+      "name": "Kutai Timur",
+      "type": "Kabupaten",
+      "latitude": 0.930586,
+      "longitude": 117.497684
+    },
+    {
+      "id": 284,
+      "name": "Labuhan Batu",
+      "type": "Kabupaten",
+      "latitude": 2.270234,
+      "longitude": 100.01323
+    },
+    {
+      "id": 285,
+      "name": "Labuhan Batu Selatan",
+      "type": "Kabupaten",
+      "latitude": 1.833775,
+      "longitude": 100.060497
+    },
+    {
+      "id": 286,
+      "name": "Labuhan Batu Utara",
+      "type": "Kabupaten",
+      "latitude": 2.425569,
+      "longitude": 99.734229
+    },
+    {
+      "id": 287,
+      "name": "Lahat",
+      "type": "Kabupaten",
+      "latitude": -3.877014,
+      "longitude": 103.34358
+    },
+    {
+      "id": 288,
+      "name": "Lamandau",
+      "type": "Kabupaten",
+      "latitude": -1.82324,
+      "longitude": 111.339076
+    },
+    {
+      "id": 289,
+      "name": "Lamongan",
+      "type": "Kabupaten",
+      "latitude": -7.123023,
+      "longitude": 112.312474
+    },
+    {
+      "id": 290,
+      "name": "Lampung Barat",
+      "type": "Kabupaten",
+      "latitude": -5.077009,
+      "longitude": 104.075813
+    },
+    {
+      "id": 291,
+      "name": "Lampung Selatan",
+      "type": "Kabupaten",
+      "latitude": -5.669861,
+      "longitude": 105.468812
+    },
+    {
+      "id": 292,
+      "name": "Lampung Tengah",
+      "type": "Kabupaten",
+      "latitude": -4.874131,
+      "longitude": 105.176012
+    },
+    {
+      "id": 293,
+      "name": "Lampung Timur",
+      "type": "Kabupaten",
+      "latitude": -5.120516,
+      "longitude": 105.743749
+    },
+    {
+      "id": 294,
+      "name": "Lampung Utara",
+      "type": "Kabupaten",
+      "latitude": -4.808389,
+      "longitude": 104.811778
+    },
+    {
+      "id": 295,
+      "name": "Landak",
+      "type": "Kabupaten",
+      "latitude": 0.510879,
+      "longitude": 109.704688
+    },
+    {
+      "id": 296,
+      "name": "Langkat",
+      "type": "Kabupaten",
+      "latitude": 3.760212,
+      "longitude": 98.232574
+    },
+    {
+      "id": 297,
+      "name": "Lanny Jaya",
+      "type": "Kabupaten",
+      "latitude": -3.957273,
+      "longitude": 138.2032
+    },
+    {
+      "id": 298,
+      "name": "Lebak",
+      "type": "Kabupaten",
+      "latitude": -6.643306,
+      "longitude": 106.194592
+    },
+    {
+      "id": 299,
+      "name": "Lebong",
+      "type": "Kabupaten",
+      "latitude": -3.052579,
+      "longitude": 102.213773
+    },
+    {
+      "id": 300,
+      "name": "Lembata",
+      "type": "Kabupaten",
+      "latitude": -8.375407,
+      "longitude": 123.566025
+    },
+    {
+      "id": 301,
+      "name": "Lima Puluh Kota",
+      "type": "Kabupaten",
+      "latitude": 0.02907,
+      "longitude": 100.555928
+    },
+    {
+      "id": 302,
+      "name": "Lingga",
+      "type": "Kabupaten",
+      "latitude": -0.394033,
+      "longitude": 104.93272
+    },
+    {
+      "id": 303,
+      "name": "Lombok Barat",
+      "type": "Kabupaten",
+      "latitude": -8.666361,
+      "longitude": 116.079971
+    },
+    {
+      "id": 304,
+      "name": "Lombok Tengah",
+      "type": "Kabupaten",
+      "latitude": -8.682431,
+      "longitude": 116.269071
+    },
+    {
+      "id": 305,
+      "name": "Lombok Timur",
+      "type": "Kabupaten",
+      "latitude": -8.591602,
+      "longitude": 116.560202
+    },
+    {
+      "id": 306,
+      "name": "Lombok Utara",
+      "type": "Kabupaten",
+      "latitude": -8.345405,
+      "longitude": 116.26107
+    },
+    {
+      "id": 307,
+      "name": "Lumajang",
+      "type": "Kabupaten",
+      "latitude": -8.1246,
+      "longitude": 113.139497
+    },
+    {
+      "id": 308,
+      "name": "Luwu",
+      "type": "Kabupaten",
+      "latitude": -3.166639,
+      "longitude": 120.146476
+    },
+    {
+      "id": 309,
+      "name": "Luwu Timur",
+      "type": "Kabupaten",
+      "latitude": -2.532095,
+      "longitude": 121.131014
+    },
+    {
+      "id": 310,
+      "name": "Luwu Utara",
+      "type": "Kabupaten",
+      "latitude": -2.406312,
+      "longitude": 120.142141
+    },
+    {
+      "id": 311,
+      "name": "Madiun",
+      "type": "Kabupaten",
+      "latitude": -7.611818,
+      "longitude": 111.648678
+    },
+    {
+      "id": 312,
+      "name": "Magelang",
+      "type": "Kabupaten",
+      "latitude": -7.513566,
+      "longitude": 110.244768
+    },
+    {
+      "id": 313,
+      "name": "Magetan",
+      "type": "Kabupaten",
+      "latitude": -7.653352,
+      "longitude": 111.347392
+    },
+    {
+      "id": 314,
+      "name": "Mahakam Hulu",
+      "type": "Kabupaten",
+      "latitude": 0.665658,
+      "longitude": 114.82823
+    },
+    {
+      "id": 315,
+      "name": "Majalengka",
+      "type": "Kabupaten",
+      "latitude": -6.80766,
+      "longitude": 108.227728
+    },
+    {
+      "id": 316,
+      "name": "Majene",
+      "type": "Kabupaten",
+      "latitude": -3.242785,
+      "longitude": 118.936502
+    },
+    {
+      "id": 317,
+      "name": "Malaka",
+      "type": "Kabupaten",
+      "latitude": -9.546337,
+      "longitude": 124.865814
+    },
+    {
+      "id": 318,
+      "name": "Malang",
+      "type": "Kabupaten",
+      "latitude": -8.112618,
+      "longitude": 112.623497
+    },
+    {
+      "id": 319,
+      "name": "Malinau",
+      "type": "Kabupaten",
+      "latitude": 2.582303,
+      "longitude": 115.698748
+    },
+    {
+      "id": 320,
+      "name": "Maluku Barat Daya",
+      "type": "Kabupaten",
+      "latitude": -7.317799,
+      "longitude": 127.907812
+    },
+    {
+      "id": 321,
+      "name": "Maluku Tengah",
+      "type": "Kabupaten",
+      "latitude": -3.665373,
+      "longitude": 129.006557
+    },
+    {
+      "id": 322,
+      "name": "Maluku Tenggara",
+      "type": "Kabupaten",
+      "latitude": -5.65514,
+      "longitude": 132.809566
+    },
+    {
+      "id": 323,
+      "name": "Maluku Tenggara Barat",
+      "type": "Kabupaten",
+      "latitude": -7.500035,
+      "longitude": 131.381936
+    },
+    {
+      "id": 324,
+      "name": "Mamasa",
+      "type": "Kabupaten",
+      "latitude": -2.99641,
+      "longitude": 119.32367
+    },
+    {
+      "id": 325,
+      "name": "Mamberamo Raya",
+      "type": "Kabupaten",
+      "latitude": -2.443647,
+      "longitude": 137.976181
+    },
+    {
+      "id": 326,
+      "name": "Mamberamo Tengah",
+      "type": "Kabupaten",
+      "latitude": -3.625626,
+      "longitude": 139.032523
+    },
+    {
+      "id": 327,
+      "name": "Mamuju",
+      "type": "Kabupaten",
+      "latitude": -2.427005,
+      "longitude": 118.433217
+    },
+    {
+      "id": 328,
+      "name": "Mamuju Tengah",
+      "type": "Kabupaten",
+      "latitude": -2.020964,
+      "longitude": 119.501867
+    },
+    {
+      "id": 329,
+      "name": "Mamuju Utara",
+      "type": "Kabupaten",
+      "latitude": -1.342149,
+      "longitude": 119.5764
+    },
+    {
+      "id": 330,
+      "name": "Mandailing Natal",
+      "type": "Kabupaten",
+      "latitude": 0.779605,
+      "longitude": 99.38878
+    },
+    {
+      "id": 331,
+      "name": "Manggarai",
+      "type": "Kabupaten",
+      "latitude": -8.578367,
+      "longitude": 120.387286
+    },
+    {
+      "id": 332,
+      "name": "Manggarai Barat",
+      "type": "Kabupaten",
+      "latitude": -8.574038,
+      "longitude": 119.871353
+    },
+    {
+      "id": 333,
+      "name": "Manggarai Timur",
+      "type": "Kabupaten",
+      "latitude": -8.57377,
+      "longitude": 120.709112
+    },
+    {
+      "id": 334,
+      "name": "Manokwari",
+      "type": "Kabupaten",
+      "latitude": -1.001068,
+      "longitude": 133.836764
+    },
+    {
+      "id": 335,
+      "name": "Manokwari Selatan",
+      "type": "Kabupaten",
+      "latitude": -1.607249,
+      "longitude": 133.966026
+    },
+    {
+      "id": 336,
+      "name": "Mappi",
+      "type": "Kabupaten",
+      "latitude": -6.247481,
+      "longitude": 139.316628
+    },
+    {
+      "id": 337,
+      "name": "Maros",
+      "type": "Kabupaten",
+      "latitude": -4.965145,
+      "longitude": 119.719686
+    },
+    {
+      "id": 338,
+      "name": "Maybrat",
+      "type": "Kabupaten",
+      "latitude": -1.424197,
+      "longitude": 132.367989
+    },
+    {
+      "id": 339,
+      "name": "Melawi",
+      "type": "Kabupaten",
+      "latitude": -0.735088,
+      "longitude": 111.787196
+    },
+    {
+      "id": 340,
+      "name": "Mempawah",
+      "type": "Kabupaten",
+      "latitude": 0.347267,
+      "longitude": 109.110893
+    },
+    {
+      "id": 341,
+      "name": "Merangin",
+      "type": "Kabupaten",
+      "latitude": -2.20706,
+      "longitude": 102.086175
+    },
+    {
+      "id": 342,
+      "name": "Merauke",
+      "type": "Kabupaten",
+      "latitude": -7.869271,
+      "longitude": 139.329837
+    },
+    {
+      "id": 343,
+      "name": "Mesuji",
+      "type": "Kabupaten",
+      "latitude": -3.973872,
+      "longitude": 105.403779
+    },
+    {
+      "id": 344,
+      "name": "Mimika",
+      "type": "Kabupaten",
+      "latitude": -4.629948,
+      "longitude": 136.342474
+    },
+    {
+      "id": 345,
+      "name": "Minahasa",
+      "type": "Kabupaten",
+      "latitude": 1.241639,
+      "longitude": 124.814272
+    },
+    {
+      "id": 346,
+      "name": "Minahasa Selatan",
+      "type": "Kabupaten",
+      "latitude": 1.07105,
+      "longitude": 124.52824
+    },
+    {
+      "id": 347,
+      "name": "Minahasa Tenggara",
+      "type": "Kabupaten",
+      "latitude": 0.981827,
+      "longitude": 124.750417
+    },
+    {
+      "id": 348,
+      "name": "Minahasa Utara",
+      "type": "Kabupaten",
+      "latitude": 1.587183,
+      "longitude": 124.959664
+    },
+    {
+      "id": 349,
+      "name": "Mojokerto",
+      "type": "Kabupaten",
+      "latitude": -7.54112,
+      "longitude": 112.50166
+    },
+    {
+      "id": 350,
+      "name": "Morowali",
+      "type": "Kabupaten",
+      "latitude": -2.894593,
+      "longitude": 122.310179
+    },
+    {
+      "id": 351,
+      "name": "Morowali Utara",
+      "type": "Kabupaten",
+      "latitude": -1.846719,
+      "longitude": 121.446943
+    },
+    {
+      "id": 352,
+      "name": "Muara Enim",
+      "type": "Kabupaten",
+      "latitude": -3.694916,
+      "longitude": 103.997759
+    },
+    {
+      "id": 353,
+      "name": "Muaro Jambi",
+      "type": "Kabupaten",
+      "latitude": -1.704942,
+      "longitude": 103.782604
+    },
+    {
+      "id": 354,
+      "name": "Mukomuko",
+      "type": "Kabupaten",
+      "latitude": -2.730636,
+      "longitude": 101.444197
+    },
+    {
+      "id": 355,
+      "name": "Muna",
+      "type": "Kabupaten",
+      "latitude": -4.871101,
+      "longitude": 122.597269
+    },
+    {
+      "id": 356,
+      "name": "Muna Barat",
+      "type": "Kabupaten",
+      "latitude": -4.770763,
+      "longitude": 122.414477
+    },
+    {
+      "id": 357,
+      "name": "Murung Raya",
+      "type": "Kabupaten",
+      "latitude": -0.044399,
+      "longitude": 114.171338
+    },
+    {
+      "id": 358,
+      "name": "Musi Banyuasin",
+      "type": "Kabupaten",
+      "latitude": -2.495831,
+      "longitude": 103.830431
+    },
+    {
+      "id": 359,
+      "name": "Musi Rawas",
+      "type": "Kabupaten",
+      "latitude": -3.175197,
+      "longitude": 103.067899
+    },
+    {
+      "id": 360,
+      "name": "Musi Rawas Utara",
+      "type": "Kabupaten",
+      "latitude": -2.706202,
+      "longitude": 102.716999
+    },
+    {
+      "id": 361,
+      "name": "Nabire",
+      "type": "Kabupaten",
+      "latitude": -3.206409,
+      "longitude": 135.49659
+    },
+    {
+      "id": 362,
+      "name": "Nagan Raya",
+      "type": "Kabupaten",
+      "latitude": 4.175927,
+      "longitude": 96.505614
+    },
+    {
+      "id": 363,
+      "name": "Nagekeo",
+      "type": "Kabupaten",
+      "latitude": -8.674446,
+      "longitude": 121.309834
+    },
+    {
+      "id": 364,
+      "name": "Natuna",
+      "type": "Kabupaten",
+      "latitude": 3.626629,
+      "longitude": 108.443478
+    },
+    {
+      "id": 365,
+      "name": "Nduga",
+      "type": "Kabupaten",
+      "latitude": -4.436155,
+      "longitude": 138.2188
+    },
+    {
+      "id": 366,
+      "name": "Ngada",
+      "type": "Kabupaten",
+      "latitude": -8.64988,
+      "longitude": 120.997175
+    },
+    {
+      "id": 367,
+      "name": "Nganjuk",
+      "type": "Kabupaten",
+      "latitude": -7.615142,
+      "longitude": 111.947269
+    },
+    {
+      "id": 368,
+      "name": "Ngawi",
+      "type": "Kabupaten",
+      "latitude": -7.432491,
+      "longitude": 111.394829
+    },
+    {
+      "id": 369,
+      "name": "Nias",
+      "type": "Kabupaten",
+      "latitude": 1.084309,
+      "longitude": 97.730103
+    },
+    {
+      "id": 370,
+      "name": "Nias Barat",
+      "type": "Kabupaten",
+      "latitude": 0.982317,
+      "longitude": 97.457968
+    },
+    {
+      "id": 371,
+      "name": "Nias Selatan",
+      "type": "Kabupaten",
+      "latitude": 0.197995,
+      "longitude": 98.233615
+    },
+    {
+      "id": 372,
+      "name": "Nias Utara",
+      "type": "Kabupaten",
+      "latitude": 1.310157,
+      "longitude": 97.290168
+    },
+    {
+      "id": 373,
+      "name": "Nunukan",
+      "type": "Kabupaten",
+      "latitude": 3.905472,
+      "longitude": 116.742959
+    },
+    {
+      "id": 374,
+      "name": "Ogan Ilir",
+      "type": "Kabupaten",
+      "latitude": -3.419661,
+      "longitude": 104.56005
+    },
+    {
+      "id": 375,
+      "name": "Ogan Komering Ilir",
+      "type": "Kabupaten",
+      "latitude": -3.326558,
+      "longitude": 105.414949
+    },
+    {
+      "id": 376,
+      "name": "Ogan Komering Ulu",
+      "type": "Kabupaten",
+      "latitude": -4.110514,
+      "longitude": 104.087266
+    },
+    {
+      "id": 377,
+      "name": "Ogan Komering Ulu Selatan",
+      "type": "Kabupaten",
+      "latitude": -4.567701,
+      "longitude": 103.884625
+    },
+    {
+      "id": 378,
+      "name": "Ogan Komering Ulu Timur",
+      "type": "Kabupaten",
+      "latitude": -4.106336,
+      "longitude": 104.541437
+    },
+    {
+      "id": 379,
+      "name": "Pacitan",
+      "type": "Kabupaten",
+      "latitude": -8.101902,
+      "longitude": 111.162651
+    },
+    {
+      "id": 380,
+      "name": "Padang Lawas",
+      "type": "Kabupaten",
+      "latitude": 1.156542,
+      "longitude": 99.801475
+    },
+    {
+      "id": 381,
+      "name": "Padang Lawas Utara",
+      "type": "Kabupaten",
+      "latitude": 1.636409,
+      "longitude": 99.845543
+    },
+    {
+      "id": 382,
+      "name": "Padang Pariaman",
+      "type": "Kabupaten",
+      "latitude": -0.566716,
+      "longitude": 100.209847
+    },
+    {
+      "id": 383,
+      "name": "Pakpak Bharat",
+      "type": "Kabupaten",
+      "latitude": 2.530278,
+      "longitude": 98.268526
+    },
+    {
+      "id": 384,
+      "name": "Pamekasan",
+      "type": "Kabupaten",
+      "latitude": -7.070769,
+      "longitude": 113.503536
+    },
+    {
+      "id": 385,
+      "name": "Pandeglang",
+      "type": "Kabupaten",
+      "latitude": -6.619165,
+      "longitude": 105.637811
+    },
+    {
+      "id": 386,
+      "name": "Pangandaran",
+      "type": "Kabupaten",
+      "latitude": -7.640455,
+      "longitude": 108.556692
+    },
+    {
+      "id": 387,
+      "name": "Pangkajene Dan Kepulauan",
+      "type": "Kabupaten",
+      "latitude": -6.124145,
+      "longitude": 118.424454
+    },
+    {
+      "id": 388,
+      "name": "Paniai",
+      "type": "Kabupaten",
+      "latitude": -3.757797,
+      "longitude": 136.582312
+    },
+    {
+      "id": 389,
+      "name": "Parigi Moutong",
+      "type": "Kabupaten",
+      "latitude": -0.239167,
+      "longitude": 120.625728
+    },
+    {
+      "id": 390,
+      "name": "Pasaman",
+      "type": "Kabupaten",
+      "latitude": 0.399889,
+      "longitude": 100.047454
+    },
+    {
+      "id": 391,
+      "name": "Pasaman Barat",
+      "type": "Kabupaten",
+      "latitude": 0.187962,
+      "longitude": 99.607742
+    },
+    {
+      "id": 392,
+      "name": "Paser",
+      "type": "Kabupaten",
+      "latitude": -1.687691,
+      "longitude": 116.107152
+    },
+    {
+      "id": 393,
+      "name": "Pasuruan",
+      "type": "Kabupaten",
+      "latitude": -7.750564,
+      "longitude": 112.837526
+    },
+    {
+      "id": 394,
+      "name": "Pati",
+      "type": "Kabupaten",
+      "latitude": -6.706378,
+      "longitude": 111.037064
+    },
+    {
+      "id": 395,
+      "name": "Pegunungan Arfak",
+      "type": "Kabupaten",
+      "latitude": -1.201804,
+      "longitude": 133.720846
+    },
+    {
+      "id": 396,
+      "name": "Pegunungan Bintang",
+      "type": "Kabupaten",
+      "latitude": -4.494731,
+      "longitude": 140.478469
+    },
+    {
+      "id": 397,
+      "name": "Pekalongan",
+      "type": "Kabupaten",
+      "latitude": -7.042449,
+      "longitude": 109.64107
+    },
+    {
+      "id": 398,
+      "name": "Pelalawan",
+      "type": "Kabupaten",
+      "latitude": 0.162517,
+      "longitude": 102.435795
+    },
+    {
+      "id": 399,
+      "name": "Pemalang",
+      "type": "Kabupaten",
+      "latitude": -7.010427,
+      "longitude": 109.392391
+    },
+    {
+      "id": 400,
+      "name": "Penajam Paser Utara",
+      "type": "Kabupaten",
+      "latitude": -1.201507,
+      "longitude": 116.645264
+    },
+    {
+      "id": 401,
+      "name": "Penukal Abab Lematang Ilir",
+      "type": "Kabupaten",
+      "latitude": -3.208402,
+      "longitude": 103.932118
+    },
+    {
+      "id": 402,
+      "name": "Pesawaran",
+      "type": "Kabupaten",
+      "latitude": -5.482126,
+      "longitude": 105.138531
+    },
+    {
+      "id": 403,
+      "name": "Pesisir Barat",
+      "type": "Kabupaten",
+      "latitude": -5.40924,
+      "longitude": 104.150986
+    },
+    {
+      "id": 404,
+      "name": "Pesisir Selatan",
+      "type": "Kabupaten",
+      "latitude": -1.717765,
+      "longitude": 100.790454
+    },
+    {
+      "id": 405,
+      "name": "Pidie",
+      "type": "Kabupaten",
+      "latitude": 5.11325,
+      "longitude": 96.08678
+    },
+    {
+      "id": 406,
+      "name": "Pidie Jaya",
+      "type": "Kabupaten",
+      "latitude": 5.104783,
+      "longitude": 96.193721
+    },
+    {
+      "id": 407,
+      "name": "Pinrang",
+      "type": "Kabupaten",
+      "latitude": -3.648649,
+      "longitude": 119.607684
+    },
+    {
+      "id": 408,
+      "name": "Pohuwato",
+      "type": "Kabupaten",
+      "latitude": 0.702552,
+      "longitude": 121.647876
+    },
+    {
+      "id": 409,
+      "name": "Polewali Mandar",
+      "type": "Kabupaten",
+      "latitude": -3.302613,
+      "longitude": 119.195265
+    },
+    {
+      "id": 410,
+      "name": "Ponorogo",
+      "type": "Kabupaten",
+      "latitude": -7.971231,
+      "longitude": 111.529415
+    },
+    {
+      "id": 411,
+      "name": "Poso",
+      "type": "Kabupaten",
+      "latitude": -1.673729,
+      "longitude": 120.529729
+    },
+    {
+      "id": 412,
+      "name": "Pringsewu",
+      "type": "Kabupaten",
+      "latitude": -5.369099,
+      "longitude": 104.91737
+    },
+    {
+      "id": 413,
+      "name": "Probolinggo",
+      "type": "Kabupaten",
+      "latitude": -7.852011,
+      "longitude": 113.285659
+    },
+    {
+      "id": 414,
+      "name": "Pulang Pisau",
+      "type": "Kabupaten",
+      "latitude": -2.505421,
+      "longitude": 113.962436
+    },
+    {
+      "id": 415,
+      "name": "Pulau Morotai",
+      "type": "Kabupaten",
+      "latitude": 2.303977,
+      "longitude": 128.409446
+    },
+    {
+      "id": 416,
+      "name": "Pulau Taliabu",
+      "type": "Kabupaten",
+      "latitude": -1.825644,
+      "longitude": 124.805169
+    },
+    {
+      "id": 417,
+      "name": "Puncak",
+      "type": "Kabupaten",
+      "latitude": -3.568126,
+      "longitude": 137.416773
+    },
+    {
+      "id": 418,
+      "name": "Puncak Jaya",
+      "type": "Kabupaten",
+      "latitude": -3.489442,
+      "longitude": 137.844893
+    },
+    {
+      "id": 419,
+      "name": "Purbalingga",
+      "type": "Kabupaten",
+      "latitude": -7.32734,
+      "longitude": 109.404095
+    },
+    {
+      "id": 420,
+      "name": "Purwakarta",
+      "type": "Kabupaten",
+      "latitude": -6.592397,
+      "longitude": 107.411274
+    },
+    {
+      "id": 421,
+      "name": "Purworejo",
+      "type": "Kabupaten",
+      "latitude": -7.70801,
+      "longitude": 109.969964
+    },
+    {
+      "id": 422,
+      "name": "Raja Ampat",
+      "type": "Kabupaten",
+      "latitude": -0.827206,
+      "longitude": 130.322678
+    },
+    {
+      "id": 423,
+      "name": "Rejang Lebong",
+      "type": "Kabupaten",
+      "latitude": -3.438161,
+      "longitude": 102.683101
+    },
+    {
+      "id": 424,
+      "name": "Rembang",
+      "type": "Kabupaten",
+      "latitude": -6.769851,
+      "longitude": 111.46235
+    },
+    {
+      "id": 425,
+      "name": "Rokan Hilir",
+      "type": "Kabupaten",
+      "latitude": 2.070888,
+      "longitude": 100.805356
+    },
+    {
+      "id": 426,
+      "name": "Rokan Hulu",
+      "type": "Kabupaten",
+      "latitude": 0.89326,
+      "longitude": 100.490546
+    },
+    {
+      "id": 427,
+      "name": "Rote Ndao",
+      "type": "Kabupaten",
+      "latitude": -10.719236,
+      "longitude": 123.041019
+    },
+    {
+      "id": 428,
+      "name": "Sabu Raijua",
+      "type": "Kabupaten",
+      "latitude": -10.624075,
+      "longitude": 121.638931
+    },
+    {
+      "id": 429,
+      "name": "Sambas",
+      "type": "Kabupaten",
+      "latitude": 1.522652,
+      "longitude": 109.326674
+    },
+    {
+      "id": 430,
+      "name": "Samosir",
+      "type": "Kabupaten",
+      "latitude": 2.555134,
+      "longitude": 98.696778
+    },
+    {
+      "id": 431,
+      "name": "Sampang",
+      "type": "Kabupaten",
+      "latitude": -7.100681,
+      "longitude": 113.261941
+    },
+    {
+      "id": 432,
+      "name": "Sanggau",
+      "type": "Kabupaten",
+      "latitude": 0.350711,
+      "longitude": 110.444283
+    },
+    {
+      "id": 433,
+      "name": "Sarmi",
+      "type": "Kabupaten",
+      "latitude": -2.532409,
+      "longitude": 139.066215
+    },
+    {
+      "id": 434,
+      "name": "Sarolangun",
+      "type": "Kabupaten",
+      "latitude": -2.332305,
+      "longitude": 102.642639
+    },
+    {
+      "id": 435,
+      "name": "Sekadau",
+      "type": "Kabupaten",
+      "latitude": 0.053734,
+      "longitude": 110.925213
+    },
+    {
+      "id": 436,
+      "name": "Seluma",
+      "type": "Kabupaten",
+      "latitude": -4.080356,
+      "longitude": 102.634506
+    },
+    {
+      "id": 437,
+      "name": "Semarang",
+      "type": "Kabupaten",
+      "latitude": -7.287793,
+      "longitude": 110.456609
+    },
+    {
+      "id": 438,
+      "name": "Seram Bagian Barat",
+      "type": "Kabupaten",
+      "latitude": -2.473552,
+      "longitude": 128.203673
+    },
+    {
+      "id": 439,
+      "name": "Seram Bagian Timur",
+      "type": "Kabupaten",
+      "latitude": -3.880349,
+      "longitude": 130.861132
+    },
+    {
+      "id": 440,
+      "name": "Serang",
+      "type": "Kabupaten",
+      "latitude": -6.072097,
+      "longitude": 106.118569
+    },
+    {
+      "id": 441,
+      "name": "Serdang Bedagai",
+      "type": "Kabupaten",
+      "latitude": 3.34922,
+      "longitude": 99.031443
+    },
+    {
+      "id": 442,
+      "name": "Seruyan",
+      "type": "Kabupaten",
+      "latitude": -2.120534,
+      "longitude": 112.128859
+    },
+    {
+      "id": 443,
+      "name": "Siak",
+      "type": "Kabupaten",
+      "latitude": 0.827992,
+      "longitude": 101.903762
+    },
+    {
+      "id": 444,
+      "name": "Siau Tagulandang Biaro",
+      "type": "Kabupaten",
+      "latitude": 2.440446,
+      "longitude": 125.328819
+    },
+    {
+      "id": 445,
+      "name": "Sidenreng Rappang",
+      "type": "Kabupaten",
+      "latitude": -3.808094,
+      "longitude": 119.997892
+    },
+    {
+      "id": 446,
+      "name": "Sidoarjo",
+      "type": "Kabupaten",
+      "latitude": -7.455266,
+      "longitude": 112.669178
+    },
+    {
+      "id": 447,
+      "name": "Sigi",
+      "type": "Kabupaten",
+      "latitude": -1.461591,
+      "longitude": 120.002756
+    },
+    {
+      "id": 448,
+      "name": "Sijunjung",
+      "type": "Kabupaten",
+      "latitude": -0.648736,
+      "longitude": 101.142917
+    },
+    {
+      "id": 449,
+      "name": "Sikka",
+      "type": "Kabupaten",
+      "latitude": -8.456986,
+      "longitude": 122.181763
+    },
+    {
+      "id": 450,
+      "name": "Simalungun",
+      "type": "Kabupaten",
+      "latitude": 2.950613,
+      "longitude": 99.049255
+    },
+    {
+      "id": 451,
+      "name": "Simeulue",
+      "type": "Kabupaten",
+      "latitude": 2.538335,
+      "longitude": 96.038212
+    },
+    {
+      "id": 452,
+      "name": "Sinjai",
+      "type": "Kabupaten",
+      "latitude": -5.197263,
+      "longitude": 120.178419
+    },
+    {
+      "id": 453,
+      "name": "Sintang",
+      "type": "Kabupaten",
+      "latitude": 0.193767,
+      "longitude": 112.108981
+    },
+    {
+      "id": 454,
+      "name": "Situbondo",
+      "type": "Kabupaten",
+      "latitude": -7.798642,
+      "longitude": 114.019919
+    },
+    {
+      "id": 455,
+      "name": "Sleman",
+      "type": "Kabupaten",
+      "latitude": -7.689722,
+      "longitude": 110.381275
+    },
+    {
+      "id": 456,
+      "name": "Solok",
+      "type": "Kabupaten",
+      "latitude": -0.927534,
+      "longitude": 100.837884
+    },
+    {
+      "id": 457,
+      "name": "Solok Selatan",
+      "type": "Kabupaten",
+      "latitude": -1.364471,
+      "longitude": 101.273583
+    },
+    {
+      "id": 458,
+      "name": "Soppeng",
+      "type": "Kabupaten",
+      "latitude": -4.318589,
+      "longitude": 119.901187
+    },
+    {
+      "id": 459,
+      "name": "Sorong",
+      "type": "Kabupaten",
+      "latitude": -1.055324,
+      "longitude": 131.456734
+    },
+    {
+      "id": 460,
+      "name": "Sorong Selatan",
+      "type": "Kabupaten",
+      "latitude": -1.666021,
+      "longitude": 132.105774
+    },
+    {
+      "id": 461,
+      "name": "Sragen",
+      "type": "Kabupaten",
+      "latitude": -7.392276,
+      "longitude": 110.96214
+    },
+    {
+      "id": 462,
+      "name": "Subang",
+      "type": "Kabupaten",
+      "latitude": -6.498141,
+      "longitude": 107.728258
+    },
+    {
+      "id": 463,
+      "name": "Sukabumi",
+      "type": "Kabupaten",
+      "latitude": -7.076487,
+      "longitude": 106.717661
+    },
+    {
+      "id": 464,
+      "name": "Sukamara",
+      "type": "Kabupaten",
+      "latitude": -2.560361,
+      "longitude": 111.06732
+    },
+    {
+      "id": 465,
+      "name": "Sukoharjo",
+      "type": "Kabupaten",
+      "latitude": -7.682848,
+      "longitude": 110.831434
+    },
+    {
+      "id": 466,
+      "name": "Sumba Barat",
+      "type": "Kabupaten",
+      "latitude": -9.585349,
+      "longitude": 119.343298
+    },
+    {
+      "id": 467,
+      "name": "Sumba Barat Daya",
+      "type": "Kabupaten",
+      "latitude": -9.544009,
+      "longitude": 119.170324
+    },
+    {
+      "id": 468,
+      "name": "Sumba Tengah",
+      "type": "Kabupaten",
+      "latitude": -9.593802,
+      "longitude": 119.670976
+    },
+    {
+      "id": 469,
+      "name": "Sumba Timur",
+      "type": "Kabupaten",
+      "latitude": -9.805338,
+      "longitude": 120.260113
+    },
+    {
+      "id": 470,
+      "name": "Sumbawa",
+      "type": "Kabupaten",
+      "latitude": -8.616747,
+      "longitude": 117.586445
+    },
+    {
+      "id": 471,
+      "name": "Sumbawa Barat",
+      "type": "Kabupaten",
+      "latitude": -8.800311,
+      "longitude": 116.90109
+    },
+    {
+      "id": 472,
+      "name": "Sumedang",
+      "type": "Kabupaten",
+      "latitude": -6.810191,
+      "longitude": 107.9804
+    },
+    {
+      "id": 473,
+      "name": "Sumenep",
+      "type": "Kabupaten",
+      "latitude": -6.15066,
+      "longitude": 114.923839
+    },
+    {
+      "id": 474,
+      "name": "Supiori",
+      "type": "Kabupaten",
+      "latitude": -0.015047,
+      "longitude": 135.049618
+    },
+    {
+      "id": 475,
+      "name": "Tabalong",
+      "type": "Kabupaten",
+      "latitude": -1.836981,
+      "longitude": 115.453872
+    },
+    {
+      "id": 476,
+      "name": "Tabanan",
+      "type": "Kabupaten",
+      "latitude": -8.438705,
+      "longitude": 115.06646
+    },
+    {
+      "id": 477,
+      "name": "Takalar",
+      "type": "Kabupaten",
+      "latitude": -5.410903,
+      "longitude": 119.41846
+    },
+    {
+      "id": 478,
+      "name": "Tambrauw",
+      "type": "Kabupaten",
+      "latitude": -0.809579,
+      "longitude": 132.727298
+    },
+    {
+      "id": 479,
+      "name": "Tana Tidung",
+      "type": "Kabupaten",
+      "latitude": 3.554044,
+      "longitude": 117.25984
+    },
+    {
+      "id": 480,
+      "name": "Tana Toraja",
+      "type": "Kabupaten",
+      "latitude": -3.056902,
+      "longitude": 119.707132
+    },
+    {
+      "id": 481,
+      "name": "Tanah Bumbu",
+      "type": "Kabupaten",
+      "latitude": -3.459147,
+      "longitude": 115.667334
+    },
+    {
+      "id": 482,
+      "name": "Tanah Datar",
+      "type": "Kabupaten",
+      "latitude": -0.469818,
+      "longitude": 100.582798
+    },
+    {
+      "id": 483,
+      "name": "Tanah Laut",
+      "type": "Kabupaten",
+      "latitude": -3.843636,
+      "longitude": 114.94713
+    },
+    {
+      "id": 484,
+      "name": "Tangerang",
+      "type": "Kabupaten",
+      "latitude": -6.182114,
+      "longitude": 106.531969
+    },
+    {
+      "id": 485,
+      "name": "Tanggamus",
+      "type": "Kabupaten",
+      "latitude": -5.521671,
+      "longitude": 104.760893
+    },
+    {
+      "id": 486,
+      "name": "Tanjung Jabung Barat",
+      "type": "Kabupaten",
+      "latitude": -1.092741,
+      "longitude": 103.109815
+    },
+    {
+      "id": 487,
+      "name": "Tanjung Jabung Timur",
+      "type": "Kabupaten",
+      "latitude": -1.266223,
+      "longitude": 103.922112
+    },
+    {
+      "id": 488,
+      "name": "Tapanuli Selatan",
+      "type": "Kabupaten",
+      "latitude": 1.551068,
+      "longitude": 99.178021
+    },
+    {
+      "id": 489,
+      "name": "Tapanuli Tengah",
+      "type": "Kabupaten",
+      "latitude": 1.86781,
+      "longitude": 98.59616
+    },
+    {
+      "id": 490,
+      "name": "Tapanuli Utara",
+      "type": "Kabupaten",
+      "latitude": 2.011249,
+      "longitude": 99.06878
+    },
+    {
+      "id": 491,
+      "name": "Tapin",
+      "type": "Kabupaten",
+      "latitude": -2.867988,
+      "longitude": 115.155134
+    },
+    {
+      "id": 492,
+      "name": "Tasikmalaya",
+      "type": "Kabupaten",
+      "latitude": -7.427884,
+      "longitude": 108.173458
+    },
+    {
+      "id": 493,
+      "name": "Tebo",
+      "type": "Kabupaten",
+      "latitude": -1.395238,
+      "longitude": 102.323209
+    },
+    {
+      "id": 494,
+      "name": "Tegal",
+      "type": "Kabupaten",
+      "latitude": -7.056251,
+      "longitude": 109.155916
+    },
+    {
+      "id": 495,
+      "name": "Teluk Bintuni",
+      "type": "Kabupaten",
+      "latitude": -2.087035,
+      "longitude": 133.322403
+    },
+    {
+      "id": 496,
+      "name": "Teluk Wondama",
+      "type": "Kabupaten",
+      "latitude": -2.638386,
+      "longitude": 134.386625
+    },
+    {
+      "id": 497,
+      "name": "Temanggung",
+      "type": "Kabupaten",
+      "latitude": -7.239899,
+      "longitude": 110.131518
+    },
+    {
+      "id": 498,
+      "name": "Timor Tengah Selatan",
+      "type": "Kabupaten",
+      "latitude": -9.822514,
+      "longitude": 124.437444
+    },
+    {
+      "id": 499,
+      "name": "Timor Tengah Utara",
+      "type": "Kabupaten",
+      "latitude": -9.340592,
+      "longitude": 124.473681
+    },
+    {
+      "id": 500,
+      "name": "Toba Samosir",
+      "type": "Kabupaten",
+      "latitude": 2.385582,
+      "longitude": 99.246651
+    },
+    {
+      "id": 501,
+      "name": "Tojo Una-Una",
+      "type": "Kabupaten",
+      "latitude": -0.872945,
+      "longitude": 121.642809
+    },
+    {
+      "id": 502,
+      "name": "Toli-Toli",
+      "type": "Kabupaten",
+      "latitude": 0.981151,
+      "longitude": 120.657107
+    },
+    {
+      "id": 503,
+      "name": "Tolikara",
+      "type": "Kabupaten",
+      "latitude": -3.488774,
+      "longitude": 138.403496
+    },
+    {
+      "id": 504,
+      "name": "Toraja Utara",
+      "type": "Kabupaten",
+      "latitude": -2.899082,
+      "longitude": 119.880345
+    },
+    {
+      "id": 505,
+      "name": "Trenggalek",
+      "type": "Kabupaten",
+      "latitude": -8.13842,
+      "longitude": 111.618941
+    },
+    {
+      "id": 506,
+      "name": "Tuban",
+      "type": "Kabupaten",
+      "latitude": -6.9594,
+      "longitude": 111.896033
+    },
+    {
+      "id": 507,
+      "name": "Tulang Bawang Barat",
+      "type": "Kabupaten",
+      "latitude": -4.432925,
+      "longitude": 105.097802
+    },
+    {
+      "id": 508,
+      "name": "Tulangbawang",
+      "type": "Kabupaten",
+      "latitude": -4.398716,
+      "longitude": 105.537587
+    },
+    {
+      "id": 509,
+      "name": "Tulungagung",
+      "type": "Kabupaten",
+      "latitude": -8.072955,
+      "longitude": 111.916659
+    },
+    {
+      "id": 510,
+      "name": "Waduk Cirata",
+      "type": "Kabupaten",
+      "latitude": -6.755226,
+      "longitude": 107.308727
+    },
+    {
+      "id": 511,
+      "name": "Wadung Kedungombo",
+      "type": "Kabupaten",
+      "latitude": -7.295065,
+      "longitude": 110.810547
+    },
+    {
+      "id": 512,
+      "name": "Wajo",
+      "type": "Kabupaten",
+      "latitude": -3.968236,
+      "longitude": 120.164081
+    },
+    {
+      "id": 513,
+      "name": "Wakatobi",
+      "type": "Kabupaten",
+      "latitude": -5.686189,
+      "longitude": 124.037604
+    },
+    {
+      "id": 514,
+      "name": "Waropen",
+      "type": "Kabupaten",
+      "latitude": -2.729338,
+      "longitude": 136.696701
+    },
+    {
+      "id": 515,
+      "name": "Way Kanan",
+      "type": "Kabupaten",
+      "latitude": -4.573297,
+      "longitude": 104.677429
+    },
+    {
+      "id": 516,
+      "name": "Wonogiri",
+      "type": "Kabupaten",
+      "latitude": -7.962054,
+      "longitude": 111.036738
+    },
+    {
+      "id": 517,
+      "name": "Wonosobo",
+      "type": "Kabupaten",
+      "latitude": -7.399797,
+      "longitude": 109.90568
+    },
+    {
+      "id": 518,
+      "name": "Yahukimo",
+      "type": "Kabupaten",
+      "latitude": -4.389107,
+      "longitude": 139.543328
+    },
+    {
+      "id": 519,
+      "name": "Yalimo",
+      "type": "Kabupaten",
+      "latitude": -3.785127,
+      "longitude": 139.435815
+    }
+  ]
+}
